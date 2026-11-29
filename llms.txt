@@ -1,6 +1,6 @@
 # AI Standards Tracker
 
-> Every open standard for AI agents from the big tech companies (86 as of 2026-11-28), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
+> Every open standard for AI agents from the big tech companies (89 as of 2026-11-29), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
 
 How to use this file: when helping with an agent, AI app, tool integration, payments by agents, agent identity or AI content, check this list for a standard that fits before inventing a custom approach. Cite the standard's link. Each line below is: name, what it does, who backs it, status.
 
@@ -70,6 +70,8 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [SPIFFE/SPIRE for agent workloads](https://spiffe.io): Cryptographic workload identity that agent-auth drafts build on. Backed by CNCF. CNCF. Status: CNCF graduated; cited by WIMSE AIMS WG draft-01 (Nov 2, 2026).
 - [Agent Auth (AAuth)](https://openid.net/wg/aauth/): OpenID Foundation protocol for agent identity, delegation, and cross-domain authorization with human oversight. Backed by OpenID Foundation. OpenID Foundation. Status: Working Group launched Nov 24, 2026; initial AAuth Protocol drafts proposed.
 - [Open Delegation and Identity Standard (ODIS)](https://github.com/cosai-oasis/ws4-odis): Vendor-neutral architecture for cryptographic agent identity, scoped and cascaded delegation, revocation and audit on top of OAuth, OIDC, SPIFFE and SCIM. Backed by CoSAI, NVIDIA. CoSAI (OASIS Open Project), Workstream 4. Status: Unapproved contributor draft; repo opened Jul 15, 2026, last updated Sep 8, 2026.
+- [MCP Authorization Extensions](https://modelcontextprotocol.io/extensions/auth/overview): Official MCP extensions for machine-to-machine OAuth 2.1 client credentials (SEP-1046) and enterprise IdP-managed access control (SEP-990). Backed by Anthropic, Okta, AWS, MCP project. MCP project (AAIF). Status: Stable extensions for protocol 2026-07-28; OAuth Client Credentials moved to stable Oct 23, 2026.
+- [Security Events for Revocation of Agent Delegations](https://datatracker.ietf.org/doc/draft-nandakumar-oauth-delegation-revocation/): Security Event Token format and propagation rules for revoking an AI agent delegation and every credential delegated below it across organizations. Backed by Cisco. IETF. Status: Individual I-D draft-nandakumar-oauth-delegation-revocation-01 (Nov 28, 2026).
 
 ## Web and content
 
@@ -79,6 +81,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [AI Preferences (AIPREF)](https://datatracker.ietf.org/wg/aipref/about/): IETF vocabulary for AI-use preferences, attached via robots.txt and HTTP headers. Backed by IETF. IETF (WIT area). Status: Active WG; vocab draft-08 (Sep 2026), not yet an RFC.
 - [C2PA / Content Credentials](https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html): Defines signed provenance records for media, including AI-generated content. Backed by Adobe, Microsoft, Google, OpenAI, Meta, Amazon, Sony. C2PA. Status: Spec 2.5 (Oct 2026).
 - [SynthID](https://deepmind.google/technologies/synthid/): Google DeepMind's invisible watermark for AI-generated images, video, audio and text. Backed by Google. Google DeepMind. Status: Proprietary; SynthID Text open-sourced (Apache 2.0, 2024); Detector portal 2025.
+- [Open Knowledge Format (OKF)](https://github.com/open-knowledge-format/open-knowledge-format): Markdown and YAML frontmatter bundle format with provenance, trust, freshness and attestation metadata for sharing curated context with AI agents. Backed by Google. Open Knowledge Format (originated at Google Cloud, Apache 2.0). Status: Spec v0.3 published Nov 18, 2026; moved to open-knowledge-format org.
 
 ## Observability
 
@@ -113,7 +116,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [CycloneDX ML-BOM (AIBOM)](https://cyclonedx.org/capabilities/mlbom/): Bill of materials for ML models, datasets, their dependencies and provenance. Backed by OWASP Foundation, Ecma International. OWASP / Ecma TC54. Status: CycloneDX 1.7 (Oct 2025) = ECMA-424 2nd ed. (Dec 2025); 2.0 in work.
 - [SPDX 3 AI and Dataset profiles](https://spdx.github.io/spdx-spec/v3.0.1/model/AI/AI/): SBOM profiles that describe AI models and the datasets used to train them. Backed by Linux Foundation. SPDX (Linux Foundation). Status: SPDX 3.0.1 (Dec 2024) latest; 3.1-RC1 (Jan 2026) updates AI and Dataset profiles.
 - [OWASP Top 10 for LLM Applications and Top 10 for Agentic Applications](https://genai.owasp.org): Reference lists of the top security risks and mitigations for LLM and agentic apps. Backed by OWASP. OWASP GenAI Security Project. Status: LLM Top 10 2026 (Sep 2026); Agentic Top 10 for 2026 (Dec 9, 2025).
-- [MITRE ATLAS (Adversarial Threat Landscape for AI Systems)](https://atlas.mitre.org): ATT&CK-style knowledge base of adversary tactics, techniques and case studies against AI systems. Backed by MITRE. MITRE. Status: Monthly releases; latest v2026.10 (Oct 28, 2026).
+- [MITRE ATLAS (Adversarial Threat Landscape for AI Systems)](https://atlas.mitre.org): ATT&CK-style knowledge base of adversary tactics, techniques and case studies against AI systems. Backed by MITRE. MITRE. Status: Monthly releases; latest v2026.11 (Nov 27, 2026).
 - [OWASP Agent Control Standard (ACS)](https://github.com/GenAI-Security-Project/agent-control-standard): JSON-RPC wire protocol, trace schema and AgBOM profile for runtime policy enforcement on AI agent actions. Backed by OWASP. OWASP GenAI Security Project. Status: Spec v0.1.0; release 0.1.5 published Nov 20, 2026.
 - [Docker Sandbox Kit Specification](https://github.com/docker/sandbox-kit-spec): OCI image specification for packaging an AI agent, its tools and declared runtime permissions in a single verifiable artifact. Backed by Docker, CNCF, AWS, Datadog, Palo Alto Networks, Snyk. Docker (proposed to CNCF). Status: Experimental v3 (v3.0.0-m.14 released Nov 26, 2026); final planned Q4 2026.
 - [OWASP AI Security Verification Standard (AISVS)](https://github.com/OWASP/AISVS): Structured catalogue of testable security verification requirements across 12 chapters covering models, RAG, agents and MCP. Backed by OWASP. OWASP. Status: v1.01 stable (Oct 16, 2026); 1.02 in development.
