@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -1045,7 +1045,7 @@
         "MITRE"
       ],
       "body": "MITRE",
-      "status": "Monthly releases; latest v2026.10 (Oct 28, 2026)",
+      "status": "Monthly releases; latest v2026.11 (Nov 27, 2026)",
       "summary": "ATT&CK-style knowledge base of adversary tactics, techniques and case studies against AI systems.",
       "url": "https://atlas.mitre.org",
       "added": "2026-11-22",
@@ -1370,6 +1370,51 @@
       "url": "https://webstore.iec.ch/en/publication/117332",
       "added": "2026-11-28",
       "verified": true
+    },
+    {
+      "id": "open-knowledge-format",
+      "name": "Open Knowledge Format (OKF)",
+      "layer": "Web and content",
+      "backers": [
+        "Google"
+      ],
+      "body": "Open Knowledge Format (originated at Google Cloud, Apache 2.0)",
+      "status": "Spec v0.3 published Nov 18, 2026; moved to open-knowledge-format org",
+      "summary": "Markdown and YAML frontmatter bundle format with provenance, trust, freshness and attestation metadata for sharing curated context with AI agents.",
+      "url": "https://github.com/open-knowledge-format/open-knowledge-format",
+      "added": "2026-11-29",
+      "verified": true
+    },
+    {
+      "id": "mcp-auth",
+      "name": "MCP Authorization Extensions",
+      "layer": "Identity and auth",
+      "backers": [
+        "Anthropic",
+        "Okta",
+        "AWS",
+        "MCP project"
+      ],
+      "body": "MCP project (AAIF)",
+      "status": "Stable extensions for protocol 2026-07-28; OAuth Client Credentials moved to stable Oct 23, 2026",
+      "summary": "Official MCP extensions for machine-to-machine OAuth 2.1 client credentials (SEP-1046) and enterprise IdP-managed access control (SEP-990).",
+      "url": "https://modelcontextprotocol.io/extensions/auth/overview",
+      "added": "2026-11-29",
+      "verified": true
+    },
+    {
+      "id": "oauth-delegation-revocation",
+      "name": "Security Events for Revocation of Agent Delegations",
+      "layer": "Identity and auth",
+      "backers": [
+        "Cisco"
+      ],
+      "body": "IETF",
+      "status": "Individual I-D draft-nandakumar-oauth-delegation-revocation-01 (Nov 28, 2026)",
+      "summary": "Security Event Token format and propagation rules for revoking an AI agent delegation and every credential delegated below it across organizations.",
+      "url": "https://datatracker.ietf.org/doc/draft-nandakumar-oauth-delegation-revocation/",
+      "added": "2026-11-29",
+      "verified": true
     }
   ],
   "changelog": [
@@ -1551,6 +1596,18 @@
         "a2a",
         "mcp-apps",
         "mcp-skills"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "note": "Daily update: added Open Knowledge Format, MCP Authorization Extensions and OAuth Agent Delegation Revocation; updated MITRE ATLAS.",
+      "added": [
+        "open-knowledge-format",
+        "mcp-auth",
+        "oauth-delegation-revocation"
+      ],
+      "updated": [
+        "mitre-atlas"
       ]
     }
   ]
