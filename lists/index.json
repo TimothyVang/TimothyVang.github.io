@@ -1,5 +1,27 @@
 [
  {
+  "slug": "2026-11-29-red-team",
+  "date": "2026-11-29",
+  "title": "9 free tools for hired security testers",
+  "track": "security",
+  "topic": "red-team",
+  "who": "people paid to break into companies with permission to find holes first (red team)",
+  "count": 9,
+  "tools": [
+   "strix",
+   "shannon",
+   "Claude-BugHunter",
+   "theHarvester",
+   "subfinder",
+   "gobuster",
+   "thc-hydra",
+   "bbot",
+   "wstg"
+  ],
+  "prompt": "/goal part",
+  "url": "https://timothyvang.github.io/lists/2026-11-29-red-team.md"
+ },
+ {
   "slug": "2026-11-28-clinics",
   "date": "2026-11-28",
   "title": "6 free tools for doctors offices and clinics",
