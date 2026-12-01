@@ -1,6 +1,6 @@
 # AI Standards Tracker
 
-> Every open standard for AI agents from the big tech companies (96 as of 2026-11-30), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
+> Every open standard for AI agents from the big tech companies (97 as of 2026-12-01), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
 
 How to use this file: when helping with an agent, AI app, tool integration, payments by agents, agent identity or AI content, check this list for a standard that fits before inventing a custom approach. Cite the standard's link. Each line below is: name, what it does, who backs it, status.
 
@@ -128,6 +128,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [OWASP AI Security Verification Standard (AISVS)](https://github.com/OWASP/AISVS): Structured catalogue of testable security verification requirements across 12 chapters covering models, RAG, agents and MCP. Backed by OWASP. OWASP. Status: v1.01 stable (Oct 16, 2026); 1.02 in development.
 - [ISO/IEC 27090:2026](https://webstore.iec.ch/en/publication/117332): Guidance on understanding, detecting and mitigating security threats and compromises specific to AI systems across their life cycle. Backed by ISO, IEC. ISO/IEC JTC 1/SC 27. Status: Published Oct 14, 2026 (Edition 1).
 - [TRACE (Trust, Runtime Attestation and Compliance Evidence)](https://github.com/agentrust-io/trace-spec): Open EAT-based receipt format recording what model, runtime, policy, data class and tool calls an AI agent used in a verifiable run. Backed by Linux Foundation, Microsoft, AMD, Intel, OPAQUE. Linux Foundation (LF Projects). Status: Spec v0.2 Developer Preview; Linux Foundation project since Aug 25, 2026; AAIF Sandbox proposal under review.
+- [Agent Control Specification (ACS)](https://github.com/responsibleai/agent-control-spec): MIT-licensed policy manifest and stateless, fail-closed decision runtime contract for placing safety controls at input, tool-call and output checkpoints of any agent framework. Backed by Microsoft, IBM, Zscaler, Arize AI. Microsoft (Responsible AI open source). Status: Draft spec 0.5.0-alpha.1; release v0.4.0-beta.2 (Nov 4, 2026); announced at Build Jun 2, 2026.
 
 ## More
 
