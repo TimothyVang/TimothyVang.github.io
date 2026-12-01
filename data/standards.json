@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -1415,6 +1415,136 @@
       "url": "https://datatracker.ietf.org/doc/draft-nandakumar-oauth-delegation-revocation/",
       "added": "2026-11-29",
       "verified": true
+    },
+    {
+      "id": "ietf-dawn",
+      "name": "IETF Discovery of Agents With Names WG (DAWN)",
+      "layer": "Agent protocols",
+      "backers": [
+        "IETF",
+        "Cisco",
+        "Alibaba"
+      ],
+      "body": "IETF (INT area)",
+      "status": "Active WG (chartered Oct 22, 2026); input drafts in progress",
+      "summary": "IETF working group defining interoperable discovery mechanisms and minimum public metadata for named AI agents and resources.",
+      "url": "https://datatracker.ietf.org/wg/dawn/about/",
+      "added": "2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "dns-aid",
+      "name": "DNS for AI Discovery (DNS-AID)",
+      "layer": "Agent protocols",
+      "backers": [
+        "Infoblox",
+        "Amazon",
+        "GoDaddy",
+        "Deutsche Telekom"
+      ],
+      "body": "IETF",
+      "status": "Individual I-D draft-mozleywilliams-dawn-dnsaid-00 (Nov 2, 2026)",
+      "summary": "Publishes AI agent endpoints, supported protocols and capability descriptor digests in DNS using SVCB, DNSSEC and optional DANE TLSA records.",
+      "url": "https://datatracker.ietf.org/doc/draft-mozleywilliams-dawn-dnsaid/",
+      "added": "2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "ietf-pace",
+      "name": "Protocol for Agent Communication Exchange (PACE)",
+      "layer": "Agent protocols",
+      "backers": [
+        "Cisco"
+      ],
+      "body": "IETF",
+      "status": "Individual I-D draft-nandakumar-agentproto-pace-01 (Nov 16, 2026)",
+      "summary": "Dialog management protocol over Media over QUIC Transport (MOQT) for multimodal, multi-party AI agent sessions carrying MCP, A2A or Poppy messages.",
+      "url": "https://datatracker.ietf.org/doc/draft-nandakumar-agentproto-pace/",
+      "added": "2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "openid-coaz-mcp",
+      "name": "COAZ-MCP (AuthZEN Binding for MCP)",
+      "layer": "Identity and auth",
+      "backers": [
+        "OpenID Foundation",
+        "CrowdStrike",
+        "Cerbos"
+      ],
+      "body": "OpenID Foundation (AuthZEN WG)",
+      "status": "Working Group Draft 1 (announced Jul 31, 2026)",
+      "summary": "Maps MCP JSON-RPC requests and tool schemas into OpenID AuthZEN policy evaluations for fine-grained authorization of AI agent tool calls.",
+      "url": "https://openid.github.io/authzen/authzen-coaz-mcp-binding-1_0.html",
+      "added": "2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "kya-os",
+      "name": "KYA-OS (Know Your Agent Operating System)",
+      "layer": "Identity and auth",
+      "backers": [
+        "Decentralized Identity Foundation",
+        "Vouched"
+      ],
+      "body": "Decentralized Identity Foundation (Trusted AI Agents WG)",
+      "status": "Spec v1.0.0 stable (Jul 29, 2026); @kya-os/mcp v1.26.0 (Nov 20, 2026)",
+      "summary": "Protocol layer giving AI agents DIDs, W3C Verifiable Credential delegation chains and detached JWS proofs for MCP tool calls.",
+      "url": "https://github.com/decentralized-identity/kya-os-mcp",
+      "added": "2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "emv-agentic-payments",
+      "name": "EMV Agentic Payments Framework",
+      "layer": "Commerce and payments",
+      "backers": [
+        "EMVCo",
+        "Visa",
+        "Mastercard",
+        "American Express"
+      ],
+      "body": "EMVCo (Agentic Payments Task Force)",
+      "status": "Framework for Specifications v1.0 Draft released Sep 1, 2026",
+      "summary": "Framework for card-based AI agent payments introducing shared Intent Services to register, track and verify consumer-authorized purchase intent.",
+      "url": "https://www.emvco.com/news-publications/emvco-requests-feedback-on-framework-for-secure-interoperable-and-scalable-card-based-agentic-payments/",
+      "added": "2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "trace-spec",
+      "name": "TRACE (Trust, Runtime Attestation and Compliance Evidence)",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Linux Foundation",
+        "Microsoft",
+        "AMD",
+        "Intel",
+        "OPAQUE"
+      ],
+      "body": "Linux Foundation (LF Projects)",
+      "status": "Spec v0.2 Developer Preview; Linux Foundation project since Aug 25, 2026; AAIF Sandbox proposal under review",
+      "summary": "Open EAT-based receipt format recording what model, runtime, policy, data class and tool calls an AI agent used in a verifiable run.",
+      "url": "https://github.com/agentrust-io/trace-spec",
+      "added": "2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "microsoft-acs",
+      "name": "Agent Control Specification (ACS)",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Microsoft",
+        "IBM",
+        "Zscaler",
+        "Arize AI"
+      ],
+      "body": "Microsoft (Responsible AI open source)",
+      "status": "Draft spec 0.5.0-alpha.1; release v0.4.0-beta.2 (Nov 4, 2026); announced at Build Jun 2, 2026",
+      "summary": "MIT-licensed policy manifest and stateless, fail-closed decision runtime contract for placing safety controls at input, tool-call and output checkpoints of any agent framework.",
+      "url": "https://github.com/responsibleai/agent-control-spec",
+      "added": "2026-12-01",
+      "verified": true
     }
   ],
   "changelog": [
@@ -1608,6 +1738,26 @@
       ],
       "updated": [
         "mitre-atlas"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Daily update: added IETF DAWN, DNS-AID, IETF PACE, OpenID COAZ-MCP, DIF KYA-OS, EMV Agentic Payments and Linux Foundation TRACE.",
+      "added": [
+        "ietf-dawn",
+        "dns-aid",
+        "ietf-pace",
+        "openid-coaz-mcp",
+        "kya-os",
+        "emv-agentic-payments",
+        "trace-spec"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "note": "Daily update: added Microsoft Agent Control Specification.",
+      "added": [
+        "microsoft-acs"
       ]
     }
   ]
