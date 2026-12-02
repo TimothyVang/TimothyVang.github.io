@@ -1,6 +1,6 @@
 # AI Standards Tracker
 
-> Every open standard for AI agents from the big tech companies (97 as of 2026-12-01), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
+> Every open standard for AI agents from the big tech companies (101 as of 2026-12-02), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
 
 How to use this file: when helping with an agent, AI app, tool integration, payments by agents, agent identity or AI content, check this list for a standard that fits before inventing a custom approach. Cite the standard's link. Each line below is: name, what it does, who backs it, status.
 
@@ -14,7 +14,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [Agent Skills (SKILL.md)](https://aaif.io/news/agentic-ai-foundation-announces-four-new-projects): Folders of instructions and scripts an agent loads on demand. Backed by Anthropic, OpenAI, Microsoft. AAIF (Linux Foundation). Status: Joined AAIF Oct 22, 2026.
 - [OpenEnv](https://aaif.io/news/agentic-ai-foundation-announces-four-new-projects): Standard environments for agent RL training and evals. Backed by Hugging Face, Meta. AAIF (Linux Foundation). Status: Joined AAIF Oct 22, 2026.
 - [OpenSandbox](https://aaif.io/news/agentic-ai-foundation-announces-four-new-projects): Sandboxes where agents run code safely. Backed by Alibaba. AAIF (Linux Foundation). Status: Joined AAIF Oct 22, 2026.
-- [agentgateway](https://agentgateway.dev): Open source proxy for MCP and A2A traffic between agents, tools and models. Backed by Solo.io, Microsoft, AWS, Cisco, Salesforce, Alibaba, Adobe, Huawei. AAIF (Linux Foundation). Status: Joined AAIF Jun 4, 2026; v1.7.0 released Oct 27, 2026.
+- [agentgateway](https://agentgateway.dev): Open source proxy for MCP and A2A traffic between agents, tools and models. Backed by Solo.io, Microsoft, AWS, Cisco, Salesforce, Alibaba, Adobe, Huawei. AAIF (Linux Foundation). Status: Joined AAIF Jun 4, 2026; v1.8.1 released Dec 1, 2026.
 - [goose](https://github.com/block/goose): Reference open-source agent built on MCP. Backed by Block. AAIF (Linux Foundation). Status: Founding AAIF project (Dec 2025).
 - [AGNTCY](https://agntcy.org): Provides open specifications for agent discovery, identity, messaging and observability. Backed by Cisco, Dell Technologies, Google, Oracle, Red Hat. Linux Foundation. Status: Linux Foundation project since Jul 29, 2025; AAIF proposal pending.
 - [Agent Communication Protocol (IBM ACP)](https://agentcommunicationprotocol.dev): IBM Research's open REST protocol for discovering agents and exchanging messages was superseded by A2A. Backed by IBM. LF AI & Data (Linux Foundation). Status: Merger into A2A announced Aug 25, 2025; standalone repo archived.
@@ -40,6 +40,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [IETF Discovery of Agents With Names WG (DAWN)](https://datatracker.ietf.org/wg/dawn/about/): IETF working group defining interoperable discovery mechanisms and minimum public metadata for named AI agents and resources. Backed by IETF, Cisco, Alibaba. IETF (INT area). Status: Active WG (chartered Oct 22, 2026); input drafts in progress.
 - [DNS for AI Discovery (DNS-AID)](https://datatracker.ietf.org/doc/draft-mozleywilliams-dawn-dnsaid/): Publishes AI agent endpoints, supported protocols and capability descriptor digests in DNS using SVCB, DNSSEC and optional DANE TLSA records. Backed by Infoblox, Amazon, GoDaddy, Deutsche Telekom. IETF. Status: Individual I-D draft-mozleywilliams-dawn-dnsaid-00 (Nov 2, 2026).
 - [Protocol for Agent Communication Exchange (PACE)](https://datatracker.ietf.org/doc/draft-nandakumar-agentproto-pace/): Dialog management protocol over Media over QUIC Transport (MOQT) for multimodal, multi-party AI agent sessions carrying MCP, A2A or Poppy messages. Backed by Cisco. IETF. Status: Individual I-D draft-nandakumar-agentproto-pace-01 (Nov 16, 2026).
+- [Agent Router](https://theagentrouter.ai): Envoy-based AI and MCP gateway defining Kubernetes routing, security and token-quota APIs across model providers and tool servers. Backed by Bloomberg, Tetrate, Netflix, AMD, Nutanix, Tencent Cloud. AAIF (Linux Foundation). Status: Joined AAIF Sep 10, 2026 (formerly Envoy AI Gateway); v1.3.0 released Nov 18, 2026.
 
 ## Agent UI
 
@@ -81,7 +82,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 
 ## Web and content
 
-- [WebMCP](https://webmachinelearning.github.io/webmcp): Lets a web page expose JavaScript tools to browser agents. Backed by Google, Microsoft. W3C Web Machine Learning Community Group. Status: Draft Community Group Report (Nov 19, 2026).
+- [WebMCP](https://webmachinelearning.github.io/webmcp): Lets a web page expose JavaScript tools to browser agents. Backed by Google, Microsoft. W3C Web Machine Learning Community Group. Status: Draft Community Group Report (Dec 1, 2026).
 - [NLWeb](https://github.com/nlweb-ai/NLWeb): Natural-language query endpoint for a website, built on MCP. Backed by Microsoft. Microsoft (open source). Status: Open source; no public deployment count.
 - [llms.txt](https://llmstxt.org): Markdown site map written for LLMs. Backed by Community, Mintlify, Anthropic. Community proposal. Status: About 10% of sites; no lab confirms reading it.
 - [AI Preferences (AIPREF)](https://datatracker.ietf.org/wg/aipref/about/): IETF vocabulary for AI-use preferences, attached via robots.txt and HTTP headers. Backed by IETF. IETF (WIT area). Status: Active WG; vocab draft-08 (Sep 2026), not yet an RFC.
@@ -93,6 +94,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 
 - [vCon Agent Session](https://github.com/vcon-dev/draft-howe-vcon-agent-session/releases/tag/v0.1.0): Embeds an AI agent's execution trace in the same signed vCon record as its conversation. Backed by Vconic. vcon-dev. Status: Project draft v0.1.0 May 20, 2026; individual I-D expired Nov 21, 2026.
 - [OpenTelemetry GenAI semantic conventions](https://github.com/open-telemetry/semantic-conventions-genai): Standard trace attributes for LLM and agent calls. Backed by Microsoft, Google, AWS, Datadog, Elastic. CNCF OpenTelemetry. Status: v0.1.0 standalone release Nov 21, 2026 (Development); adds A2A and agent spans.
+- [OpenInference](https://openinf.dev/spec/): OpenTelemetry trace semantic conventions and schema registry for LLM calls, agent steps, tool invocations, retrieval and evaluations. Backed by Arize AI, Dynatrace. Arize AI (Apache 2.0; instrumentation code-granted to CNCF OpenTelemetry). Status: Active spec; Weaver schema registry v0.0.1 released Nov 21, 2026; OTel code grant accepted Jun 16, 2026.
 
 ## Model formats and APIs
 
@@ -104,6 +106,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [Croissant](https://docs.mlcommons.org/croissant/docs/croissant-spec-1.1.html): Machine-readable metadata format for ML datasets, built on schema.org. Backed by MLCommons, Google, Hugging Face, Kaggle, OpenML, Open Data Institute. MLCommons (Croissant Working Group). Status: v1.1 published Jan 29, 2026.
 - [OpenAI Realtime API](https://developers.openai.com/api/docs/guides/realtime): OpenAI API for low-latency speech-to-speech voice agents over WebRTC or WebSocket. Backed by OpenAI. OpenAI. Status: GA (current model gpt-realtime-2.1, 2026).
 - [OpenAPI Specification and Arazzo](https://spec.openapis.org/): API descriptions plus multi-step API workflows that agents can turn into tools. Backed by Linux Foundation, Google, Microsoft. OpenAPI Initiative (Linux Foundation). Status: OpenAPI 3.2.1 (Sep 10, 2026); Arazzo 1.1.0 (May 17, 2026).
+- [OpenAI-compatible Decisions API](https://developers.openai.com/api/docs/guides/decisions): POST /v1/decisions API shape for fast typed predicate, choice and score evaluations over text, images, JSON and agent tool traces. Backed by OpenAI, Microsoft, agentgateway, Agent Router. OpenAI (de facto; implemented across gateways and providers). Status: Beta Oct 6, 2026; GA Oct 22, 2026; multi-provider gateway support Dec 2026.
 
 ## Governance
 
@@ -129,6 +132,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [ISO/IEC 27090:2026](https://webstore.iec.ch/en/publication/117332): Guidance on understanding, detecting and mitigating security threats and compromises specific to AI systems across their life cycle. Backed by ISO, IEC. ISO/IEC JTC 1/SC 27. Status: Published Oct 14, 2026 (Edition 1).
 - [TRACE (Trust, Runtime Attestation and Compliance Evidence)](https://github.com/agentrust-io/trace-spec): Open EAT-based receipt format recording what model, runtime, policy, data class and tool calls an AI agent used in a verifiable run. Backed by Linux Foundation, Microsoft, AMD, Intel, OPAQUE. Linux Foundation (LF Projects). Status: Spec v0.2 Developer Preview; Linux Foundation project since Aug 25, 2026; AAIF Sandbox proposal under review.
 - [Agent Control Specification (ACS)](https://github.com/responsibleai/agent-control-spec): MIT-licensed policy manifest and stateless, fail-closed decision runtime contract for placing safety controls at input, tool-call and output checkpoints of any agent framework. Backed by Microsoft, IBM, Zscaler, Arize AI. Microsoft (Responsible AI open source). Status: Draft spec 0.5.0-alpha.1; release v0.4.0-beta.2 (Nov 4, 2026); announced at Build Jun 2, 2026.
+- [Agent Hooks (AGENT-HOOKS)](https://github.com/responsibleai/agent-hooks): MIT-licensed control contract defining eight agent-loop interception points, fail-closed verdicts, a host declaration schema and a conformance vector kit. Backed by Microsoft. Microsoft (Responsible AI open source). Status: Spec 0.1 and SDK v0.1.0-beta.3 released Oct 22, 2026; draft 1.1 in development.
 
 ## More
 
