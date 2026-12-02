@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -140,7 +140,7 @@
         "Huawei"
       ],
       "body": "AAIF (Linux Foundation)",
-      "status": "Joined AAIF Jun 4, 2026; v1.7.0 released Oct 27, 2026",
+      "status": "Joined AAIF Jun 4, 2026; v1.8.1 released Dec 1, 2026",
       "summary": "Open source proxy for MCP and A2A traffic between agents, tools and models.",
       "url": "https://agentgateway.dev",
       "added": "2026-11-22",
@@ -573,7 +573,7 @@
         "Microsoft"
       ],
       "body": "W3C Web Machine Learning Community Group",
-      "status": "Draft Community Group Report (Nov 19, 2026)",
+      "status": "Draft Community Group Report (Dec 1, 2026)",
       "summary": "Lets a web page expose JavaScript tools to browser agents.",
       "url": "https://webmachinelearning.github.io/webmcp",
       "added": "2026-11-22",
@@ -1545,6 +1545,71 @@
       "url": "https://github.com/responsibleai/agent-control-spec",
       "added": "2026-12-01",
       "verified": true
+    },
+    {
+      "id": "agent-hooks",
+      "name": "Agent Hooks (AGENT-HOOKS)",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Microsoft"
+      ],
+      "body": "Microsoft (Responsible AI open source)",
+      "status": "Spec 0.1 and SDK v0.1.0-beta.3 released Oct 22, 2026; draft 1.1 in development",
+      "summary": "MIT-licensed control contract defining eight agent-loop interception points, fail-closed verdicts, a host declaration schema and a conformance vector kit.",
+      "url": "https://github.com/responsibleai/agent-hooks",
+      "added": "2026-12-02",
+      "verified": true
+    },
+    {
+      "id": "agent-router",
+      "name": "Agent Router",
+      "layer": "Agent protocols",
+      "backers": [
+        "Bloomberg",
+        "Tetrate",
+        "Netflix",
+        "AMD",
+        "Nutanix",
+        "Tencent Cloud"
+      ],
+      "body": "AAIF (Linux Foundation)",
+      "status": "Joined AAIF Sep 10, 2026 (formerly Envoy AI Gateway); v1.3.0 released Nov 18, 2026",
+      "summary": "Envoy-based AI and MCP gateway defining Kubernetes routing, security and token-quota APIs across model providers and tool servers.",
+      "url": "https://theagentrouter.ai",
+      "added": "2026-12-02",
+      "verified": true
+    },
+    {
+      "id": "openinference",
+      "name": "OpenInference",
+      "layer": "Observability",
+      "backers": [
+        "Arize AI",
+        "Dynatrace"
+      ],
+      "body": "Arize AI (Apache 2.0; instrumentation code-granted to CNCF OpenTelemetry)",
+      "status": "Active spec; Weaver schema registry v0.0.1 released Nov 21, 2026; OTel code grant accepted Jun 16, 2026",
+      "summary": "OpenTelemetry trace semantic conventions and schema registry for LLM calls, agent steps, tool invocations, retrieval and evaluations.",
+      "url": "https://openinf.dev/spec/",
+      "added": "2026-12-02",
+      "verified": true
+    },
+    {
+      "id": "openai-decisions",
+      "name": "OpenAI-compatible Decisions API",
+      "layer": "Model formats and APIs",
+      "backers": [
+        "OpenAI",
+        "Microsoft",
+        "agentgateway",
+        "Agent Router"
+      ],
+      "body": "OpenAI (de facto; implemented across gateways and providers)",
+      "status": "Beta Oct 6, 2026; GA Oct 22, 2026; multi-provider gateway support Dec 2026",
+      "summary": "POST /v1/decisions API shape for fast typed predicate, choice and score evaluations over text, images, JSON and agent tool traces.",
+      "url": "https://developers.openai.com/api/docs/guides/decisions",
+      "added": "2026-12-02",
+      "verified": true
     }
   ],
   "changelog": [
@@ -1758,6 +1823,20 @@
       "note": "Daily update: added Microsoft Agent Control Specification.",
       "added": [
         "microsoft-acs"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "note": "Daily update: added Agent Hooks, Agent Router, OpenInference and OpenAI-compatible Decisions API; updated agentgateway and WebMCP.",
+      "added": [
+        "agent-hooks",
+        "agent-router",
+        "openinference",
+        "openai-decisions"
+      ],
+      "updated": [
+        "agentgateway",
+        "webmcp"
       ]
     }
   ]
