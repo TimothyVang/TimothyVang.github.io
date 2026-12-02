@@ -1,5 +1,23 @@
 [
  {
+  "slug": "2026-12-02-robots-that-learn",
+  "date": "2026-12-02",
+  "title": "5 free open tools and guides for teaching robots on your computer first",
+  "track": "drone-ai",
+  "topic": "robots-that-learn",
+  "who": "people teaching drones and robots to learn by trial and error",
+  "count": 5,
+  "tools": [
+   "open-robotics-plugin",
+   "opendm",
+   "Embodied-AI-Guide",
+   "Embodied-AI",
+   "opengeniemaster"
+  ],
+  "prompt": "/goal part",
+  "url": "https://timothyvang.github.io/lists/2026-12-02-robots-that-learn.md"
+ },
+ {
   "slug": "2026-11-29-red-team",
   "date": "2026-11-29",
   "title": "9 free tools for hired security testers",

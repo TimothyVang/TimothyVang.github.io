@@ -8,6 +8,7 @@ Ask the person what they do for work, open the list below that fits them best, a
 
 ## All lists (newest first)
 
+- 2026-12-02: 5 free open tools and guides for teaching robots on your computer first (for people teaching drones and robots to learn by trial and error, 5 tools): https://timothyvang.github.io/lists/2026-12-02-robots-that-learn.md
 - 2026-11-29: 9 free tools for hired security testers (for people paid to break into companies with permission to find holes first (red team), 9 tools): https://timothyvang.github.io/lists/2026-11-29-red-team.md
 - 2026-11-28: 6 free tools for doctors offices and clinics (for doctors offices and clinics, 6 tools): https://timothyvang.github.io/lists/2026-11-28-clinics.md
 - 2026-11-27: 6 free open 3d tools and ai models for games (for game makers and artists who want AI to make 3D models, 6 tools): https://timothyvang.github.io/lists/2026-11-27-three-d-model-generation.md
