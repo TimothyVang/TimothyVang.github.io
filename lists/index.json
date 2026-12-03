@@ -1,5 +1,25 @@
 [
  {
+  "slug": "2026-12-03-two-d-art-generation",
+  "date": "2026-12-03",
+  "title": "7 free open 2d art, pixel sprite, and image ai tools from this year",
+  "track": "game-ai",
+  "topic": "2d-art-generation",
+  "who": "game makers and artists who make art with AI",
+  "count": 7,
+  "tools": [
+   "pixelfx",
+   "sprite-stacking",
+   "posewear",
+   "MOSS-Image",
+   "FLUX.2-klein-4B",
+   "Steppe-Flux.2",
+   "MOSS-Image-PixelArt-16x16"
+  ],
+  "prompt": "/goal part",
+  "url": "https://timothyvang.github.io/lists/2026-12-03-two-d-art-generation.md"
+ },
+ {
   "slug": "2026-12-02-robots-that-learn",
   "date": "2026-12-02",
   "title": "5 free open tools and guides for teaching robots on your computer first",
