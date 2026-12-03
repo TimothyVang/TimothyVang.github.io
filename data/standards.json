@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -217,11 +217,13 @@
       "backers": [
         "Google",
         "Hugging Face",
+        "Amazon",
+        "Ericsson",
         "Microsoft",
         "GoDaddy"
       ],
       "body": "Agentic Resource Discovery working group",
-      "status": "Proposal v0.91 (Aug 26, 2026)",
+      "status": "Proposal v0.91 (Aug 26, 2026); submitted to IETF DAWN as 3 Internet-Drafts Oct 30, 2026",
       "summary": "Defines how AI clients discover tools, skills, APIs and agents across independent registries.",
       "url": "https://agenticresourcediscovery.org/spec/",
       "added": "2026-11-22",
@@ -355,11 +357,16 @@
       "backers": [
         "Google",
         "Shopify",
+        "Stripe",
+        "Amazon",
+        "Meta",
+        "Microsoft",
+        "Salesforce",
         "Walmart",
         "Target"
       ],
-      "body": "Google and Shopify",
-      "status": "Spec 2026-08-25",
+      "body": "UCP Governance Council (Google, Shopify, Stripe)",
+      "status": "Spec 2026-08-25; Stripe joined Google and Shopify on Governance Council; Shopping, Food, Lodging and Payments Tech Councils seated",
       "summary": "Discovery, cart, checkout and after-sales for agent shoppers.",
       "url": "https://ucp.dev/latest/specification/overview/",
       "added": "2026-11-22",
@@ -1105,10 +1112,11 @@
       "name": "SPIFFE/SPIRE for agent workloads",
       "layer": "Identity and auth",
       "backers": [
-        "CNCF"
+        "CNCF",
+        "AWS"
       ],
       "body": "CNCF",
-      "status": "CNCF graduated; cited by WIMSE AIMS WG draft-01 (Nov 2, 2026)",
+      "status": "CNCF graduated; cited by WIMSE AIMS WG draft-01 (Nov 2, 2026); adopted in AWS IAM for agents (Dec 1, 2026)",
       "summary": "Cryptographic workload identity that agent-auth drafts build on.",
       "url": "https://spiffe.io",
       "added": "2026-11-22",
@@ -1610,6 +1618,57 @@
       "url": "https://developers.openai.com/api/docs/guides/decisions",
       "added": "2026-12-02",
       "verified": true
+    },
+    {
+      "id": "openid-aarp",
+      "name": "AuthZEN Access Request and Approval Profile (AARP)",
+      "layer": "Identity and auth",
+      "backers": [
+        "OpenID Foundation",
+        "Okta",
+        "SailPoint",
+        "Cerbos",
+        "Axiomatics"
+      ],
+      "body": "OpenID Foundation (AuthZEN WG)",
+      "status": "Working Group Draft 1 updated Nov 23, 2026 (approved Jun 15, 2026); Actor Delegation companion draft Nov 23, 2026",
+      "summary": "Extends OpenID AuthZEN so autonomous agents and apps can turn a requestable policy denial into an asynchronous approval task and re-evaluate access at enforcement time.",
+      "url": "https://openid.github.io/authzen/authzen-access-request-approval-profile-1_0.html",
+      "added": "2026-12-03",
+      "verified": true
+    },
+    {
+      "id": "mcpb",
+      "name": "MCP Bundles (.mcpb)",
+      "layer": "Agent protocols",
+      "backers": [
+        "Anthropic",
+        "Microsoft",
+        "MCP project"
+      ],
+      "body": "MCP project (AAIF)",
+      "status": "Adopted by MCP project Nov 21, 2025; manifest schema v0.3 stable, v0.4 experimental; CLI v2.1.2 (Dec 4, 2025)",
+      "summary": "ZIP archive and manifest.json package format for one-click installation of local Node.js, Python or binary MCP servers across desktop AI clients.",
+      "url": "https://github.com/modelcontextprotocol/mcpb",
+      "added": "2026-12-03",
+      "verified": true
+    },
+    {
+      "id": "erc-8004",
+      "name": "ERC-8004: Trustless Agents",
+      "layer": "Identity and auth",
+      "backers": [
+        "MetaMask",
+        "Ethereum Foundation",
+        "Google",
+        "Coinbase"
+      ],
+      "body": "Ethereum (Standards Track ERC)",
+      "status": "Draft ERC (proposed Aug 13, 2025); Identity and Reputation registries live on Ethereum Mainnet, Base and L2s (2026)",
+      "summary": "Defines on-chain Identity, Reputation and Validation registries plus an agent registration JSON file linking MCP, A2A, OASF and DID endpoints.",
+      "url": "https://eips.ethereum.org/EIPS/eip-8004",
+      "added": "2026-12-03",
+      "verified": true
     }
   ],
   "changelog": [
@@ -1837,6 +1896,20 @@
       "updated": [
         "agentgateway",
         "webmcp"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "note": "Daily update: added OpenID AuthZEN AARP, MCP Bundles (.mcpb) and ERC-8004; updated ARD, UCP and SPIFFE for agent workloads.",
+      "added": [
+        "openid-aarp",
+        "mcpb",
+        "erc-8004"
+      ],
+      "updated": [
+        "agentic-resource-discovery",
+        "ucp",
+        "spiffe-agents"
       ]
     }
   ]
