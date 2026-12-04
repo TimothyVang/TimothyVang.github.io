@@ -1,5 +1,23 @@
 [
  {
+  "slug": "2026-12-04-emerging-defense-tech",
+  "date": "2026-12-04",
+  "title": "5 free open-source tools for drone sound alerts, satellite ground stations, radio scanning, and python vision",
+  "track": "drone-ai",
+  "topic": "emerging-defense-tech",
+  "who": "people watching where drone and defense tech is going",
+  "count": 5,
+  "tools": [
+   "batear",
+   "ground-station",
+   "OrcSDR",
+   "sahi",
+   "torchgeo"
+  ],
+  "prompt": "/goal read https://timothyvang.github.io/lists/2026-12-04-emerging-defense-tech.md then ask me 3 questions about my sensor, radio, or vision project and help me pick one to try. dont install anything yet.",
+  "url": "https://timothyvang.github.io/lists/2026-12-04-emerging-defense-tech.md"
+ },
+ {
   "slug": "2026-12-03-two-d-art-generation",
   "date": "2026-12-03",
   "title": "7 free open 2d art, pixel sprite, and image ai tools from this year",
