@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -1174,7 +1174,7 @@
         "OpenID Foundation"
       ],
       "body": "OpenID Foundation",
-      "status": "Working Group launched Nov 24, 2026; initial AAuth Protocol drafts proposed",
+      "status": "WG launched Nov 24, 2026; scope and 6 initial WG drafts adopted Nov 30, 2026",
       "summary": "OpenID Foundation protocol for agent identity, delegation, and cross-domain authorization with human oversight.",
       "url": "https://openid.net/wg/aauth/",
       "added": "2026-11-24",
@@ -1249,7 +1249,7 @@
         "OWASP"
       ],
       "body": "OWASP GenAI Security Project",
-      "status": "Spec v0.1.0; release 0.1.5 published Nov 20, 2026",
+      "status": "Spec v0.1.0; release 0.1.6 published Dec 3, 2026",
       "summary": "JSON-RPC wire protocol, trace schema and AgBOM profile for runtime policy enforcement on AI agent actions.",
       "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
       "added": "2026-11-26",
@@ -1465,7 +1465,7 @@
         "Cisco"
       ],
       "body": "IETF",
-      "status": "Individual I-D draft-nandakumar-agentproto-pace-01 (Nov 16, 2026)",
+      "status": "Individual I-D draft-nandakumar-agentproto-pace-02 (Dec 3, 2026)",
       "summary": "Dialog management protocol over Media over QUIC Transport (MOQT) for multimodal, multi-party AI agent sessions carrying MCP, A2A or Poppy messages.",
       "url": "https://datatracker.ietf.org/doc/draft-nandakumar-agentproto-pace/",
       "added": "2026-11-30",
@@ -1668,6 +1668,78 @@
       "summary": "Defines on-chain Identity, Reputation and Validation registries plus an agent registration JSON file linking MCP, A2A, OASF and DID endpoints.",
       "url": "https://eips.ethereum.org/EIPS/eip-8004",
       "added": "2026-12-03",
+      "verified": true
+    },
+    {
+      "id": "agent-skills-discovery",
+      "name": "Agent Skills Discovery (/.well-known/agent-skills)",
+      "layer": "Agent protocols",
+      "backers": [
+        "Cloudflare"
+      ],
+      "body": "Cloudflare (Apache 2.0)",
+      "status": "Draft v0.2.0 (updated Mar 12, 2026; published Jan 17, 2026)",
+      "summary": "Publishes a JSON index at /.well-known/agent-skills/index.json so agents can discover and verify SKILL.md files and skill archives by SHA-256 digest.",
+      "url": "https://github.com/cloudflare/agent-skills-discovery-rfc",
+      "added": "2026-12-04",
+      "verified": true
+    },
+    {
+      "id": "rsl",
+      "name": "Really Simple Licensing (RSL)",
+      "layer": "Web and content",
+      "backers": [
+        "Cloudflare",
+        "Fastly",
+        "Akamai",
+        "Reddit",
+        "Yahoo",
+        "O'Reilly Media",
+        "Ziff Davis"
+      ],
+      "body": "RSL Technical Steering Committee (RSL Collective)",
+      "status": "v1.0 Recommendation (published Dec 10, 2025; latest errata Aug 7, 2026)",
+      "summary": "XML format and OAuth-based Open License Protocol for declaring machine-readable AI training, inference, attribution and payment terms on web content.",
+      "url": "https://rslstandard.org/rsl",
+      "added": "2026-12-04",
+      "verified": true
+    },
+    {
+      "id": "modelpack",
+      "name": "CNCF ModelPack Specification",
+      "layer": "Model formats and APIs",
+      "backers": [
+        "CNCF",
+        "Red Hat",
+        "Docker",
+        "Ant Group",
+        "Nutanix"
+      ],
+      "body": "CNCF",
+      "status": "CNCF Sandbox since May 13, 2025; spec v0.0.7; supported in Docker Model Runner (Aug 2026)",
+      "summary": "OCI artifact manifest, config and layer media-type specification for packaging, distributing and mounting AI models across container registries and Kubernetes.",
+      "url": "https://github.com/modelpack/model-spec",
+      "added": "2026-12-04",
+      "verified": true
+    },
+    {
+      "id": "k8s-ai-conformance",
+      "name": "Certified Kubernetes AI Conformance",
+      "layer": "Governance",
+      "backers": [
+        "CNCF",
+        "AWS",
+        "Google",
+        "Microsoft",
+        "Red Hat",
+        "Oracle",
+        "Alibaba"
+      ],
+      "body": "CNCF (Kubernetes AI Conformance project)",
+      "status": "Launched Nov 11, 2025; 40 certified platforms (Nov 2026); v1.37 checklist active",
+      "summary": "Certification framework and test suite verifying that a Kubernetes platform meets accelerator, inference-routing, scheduling, sandboxing and metrics requirements for AI and agentic workloads.",
+      "url": "https://github.com/cncf/k8s-ai-conformance",
+      "added": "2026-12-04",
       "verified": true
     }
   ],
@@ -1910,6 +1982,21 @@
         "agentic-resource-discovery",
         "ucp",
         "spiffe-agents"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "note": "Daily update: added Agent Skills Discovery, Really Simple Licensing, CNCF ModelPack and Kubernetes AI Conformance; updated OpenID AAuth, OWASP ACS and IETF PACE.",
+      "added": [
+        "agent-skills-discovery",
+        "rsl",
+        "modelpack",
+        "k8s-ai-conformance"
+      ],
+      "updated": [
+        "openid-aauth",
+        "owasp-acs",
+        "ietf-pace"
       ]
     }
   ]
