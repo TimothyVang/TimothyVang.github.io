@@ -20,6 +20,24 @@
   "url": "https://timothyvang.github.io/lists/2026-12-03-two-d-art-generation.md"
  },
  {
+  "slug": "2026-12-03-2d-art-generation",
+  "date": "2026-12-03",
+  "title": "5 free 2026 open-source 2d art tools and ai image models across github and hugging face",
+  "track": "game-ai",
+  "topic": "2d-art-generation",
+  "who": "game makers and artists who make art with AI",
+  "count": 5,
+  "tools": [
+   "pixelfx",
+   "sprite-stacking",
+   "posewear",
+   "MOSS-Image",
+   "FLUX.2-klein-4B"
+  ],
+  "prompt": "/goal read https://timothyvang.github.io/lists/2026-12-03-2d-art-generation.md then ask me 3 questions about my art and help me pick one to try. dont install anything yet.",
+  "url": "https://timothyvang.github.io/lists/2026-12-03-2d-art-generation.md"
+ },
+ {
   "slug": "2026-12-02-robots-that-learn",
   "date": "2026-12-02",
   "title": "5 free open tools and guides for teaching robots on your computer first",

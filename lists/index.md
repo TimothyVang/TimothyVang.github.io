@@ -9,6 +9,7 @@ Ask the person what they do for work, open the list below that fits them best, a
 ## All lists (newest first)
 
 - 2026-12-03: 7 free open 2d art, pixel sprite, and image ai tools from this year (for game makers and artists who make art with AI, 7 tools): https://timothyvang.github.io/lists/2026-12-03-two-d-art-generation.md
+- 2026-12-03: 5 free 2026 open-source 2d art tools and ai image models across github and hugging face (for game makers and artists who make art with AI, 5 tools): https://timothyvang.github.io/lists/2026-12-03-2d-art-generation.md
 - 2026-12-02: 5 free open tools and guides for teaching robots on your computer first (for people teaching drones and robots to learn by trial and error, 5 tools): https://timothyvang.github.io/lists/2026-12-02-robots-that-learn.md
 - 2026-11-29: 9 free tools for hired security testers (for people paid to break into companies with permission to find holes first (red team), 9 tools): https://timothyvang.github.io/lists/2026-11-29-red-team.md
 - 2026-11-28: 6 free tools for doctors offices and clinics (for doctors offices and clinics, 6 tools): https://timothyvang.github.io/lists/2026-11-28-clinics.md
