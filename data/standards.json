@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -1741,6 +1741,50 @@
       "url": "https://github.com/cncf/k8s-ai-conformance",
       "added": "2026-12-04",
       "verified": true
+    },
+    {
+      "id": "multimodal-ai-token-transport",
+      "name": "Multimodal AI Token Transport",
+      "layer": "Model formats and APIs",
+      "backers": [
+        "Huawei Technologies"
+      ],
+      "body": "Individual IETF submissions (not working-group adopted)",
+      "status": "Initial HTTP, MOQT and RTP Internet-Drafts (-00), Dec 4, 2026",
+      "summary": "Defines a shared binary format for carrying discrete tokens and continuous embeddings over HTTP, Media over QUIC and RTP.",
+      "url": "https://datatracker.ietf.org/doc/draft-mekuria-avtcore-rtp-payload-mlm-tokens/",
+      "added": "2026-12-05",
+      "verified": true
+    },
+    {
+      "id": "a-comm-evidence-protocol",
+      "name": "A-Comm Evidence Protocol (AEP)",
+      "layer": "Commerce and payments",
+      "backers": [
+        "A-Comm Technologies",
+        "Forter",
+        "Trulioo"
+      ],
+      "body": "A-Comm Evidence Protocol Consortium",
+      "status": "Spec v1.0.3 published Nov 30, 2026",
+      "summary": "Defines a tamper-evident chain of agentic transaction records that merchants and payment processors can verify and export for disputes.",
+      "url": "https://acommevidenceprotocol.org/spec/v1.0.3",
+      "added": "2026-12-05",
+      "verified": true
+    },
+    {
+      "id": "cedulon",
+      "name": "Cedulon Spend Receipts and Payment Rail Reconciliation",
+      "layer": "Commerce and payments",
+      "backers": [
+        "Verax Teknoloji"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Individual Internet-Draft -07, Dec 5, 2026",
+      "summary": "Defines signed receipts for AI agent spending and a way to compare them with payment rail records to detect missing or mismatched receipts.",
+      "url": "https://datatracker.ietf.org/doc/draft-dogru-cedulon-core/",
+      "added": "2026-12-05",
+      "verified": true
     }
   ],
   "changelog": [
@@ -1997,6 +2041,14 @@
         "openid-aauth",
         "owasp-acs",
         "ietf-pace"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "added": [
+        "multimodal-ai-token-transport",
+        "a-comm-evidence-protocol",
+        "cedulon"
       ]
     }
   ]
