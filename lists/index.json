@@ -1,5 +1,26 @@
 [
  {
+  "slug": "2026-12-05-purple-team",
+  "date": "2026-12-05",
+  "title": "8 FREE open-source purple-team tools to test your own alerts",
+  "track": "security",
+  "topic": "purple-team",
+  "who": "teams where attackers and defenders work together to test alarms (purple team)",
+  "count": 8,
+  "tools": [
+   "cve-mcp-server",
+   "ARES",
+   "caldera",
+   "stratus-red-team",
+   "attack_range",
+   "monkey",
+   "attack-navigator",
+   "attackgen"
+  ],
+  "prompt": "/goal in chatgpt):",
+  "url": "https://timothyvang.github.io/lists/2026-12-05-purple-team.md"
+ },
+ {
   "slug": "2026-12-04-emerging-defense-tech",
   "date": "2026-12-04",
   "title": "5 free open-source tools for drone sound alerts, satellite ground stations, radio scanning, and python vision",
