@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -1785,6 +1785,90 @@
       "url": "https://datatracker.ietf.org/doc/draft-dogru-cedulon-core/",
       "added": "2026-12-05",
       "verified": true
+    },
+    {
+      "id": "accord",
+      "name": "ACCORD",
+      "layer": "Agent protocols",
+      "backers": [
+        "Cisco"
+      ],
+      "body": "Internet of Cognition (Outshift by Cisco)",
+      "status": "Open protocol and reference implementation released Oct 27, 2026",
+      "summary": "Lets agents agree on the task, terminology and acceptance criteria in a shared intent contract before work begins.",
+      "url": "https://ioc-project.github.io/cognition-protocols/protocols/accord/",
+      "added": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "concord",
+      "name": "CONCORD",
+      "layer": "Agent protocols",
+      "backers": [
+        "Cisco"
+      ],
+      "body": "Internet of Cognition (Outshift by Cisco)",
+      "status": "Spec v0.1.0 released Nov 27, 2026",
+      "summary": "Lets agents compare competing proposals and records whether the selected outcome meets every participant's acceptance threshold.",
+      "url": "https://github.com/ioc-project/cognition-protocols/releases/tag/concord-spec-v0.1.0",
+      "added": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "agent-passport",
+      "name": "Agent Passports and Delegation Receipts",
+      "layer": "Identity and auth",
+      "backers": [
+        "Redthread Security"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Individual Internet-Draft -03 posted Dec 4, 2026",
+      "summary": "Defines signed agent passports and delegation receipts so an HTTP recipient can verify the agent's controller, build and delegated authority.",
+      "url": "https://datatracker.ietf.org/doc/draft-le-agent-passport/",
+      "added": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "eagf",
+      "name": "Enterprise Agent Governance Framework (EAGF)",
+      "layer": "Governance",
+      "backers": [
+        "Alygn (Intention Alliance Inc.)"
+      ],
+      "body": "EAGF project",
+      "status": "Draft record schemas published Nov 27, 2026; individual companion Internet-Draft -04",
+      "summary": "Defines JSON record shapes for agent authority, decisions and evidence so organizations can review what governed a delegation.",
+      "url": "https://github.com/davidrlunag/eagf-specification/blob/main/docs/CONFORMANCE.md",
+      "added": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "sip-1",
+      "name": "Shuliak Isolation Protocol (SIP-1)",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Shuliak Corp"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Individual Internet-Draft -01 (revision 3.1), Nov 29, 2026",
+      "summary": "Specifies how a local MCP proxy masks sensitive data, enforces tool-call policy and records auditable events without opening network sockets.",
+      "url": "https://datatracker.ietf.org/doc/draft-shuliak-sip-zero-egress/",
+      "added": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "owasp-mcp-top-10",
+      "name": "OWASP MCP Top 10",
+      "layer": "Security and supply chain",
+      "backers": [
+        "OWASP Foundation"
+      ],
+      "body": "OWASP Foundation",
+      "status": "2025 edition; beta and pilot testing",
+      "summary": "Catalogs ten security risks specific to MCP systems and recommends controls for developers and auditors.",
+      "url": "https://owasp.org/projects/mcp-top-10",
+      "added": "2026-12-06",
+      "verified": true
     }
   ],
   "changelog": [
@@ -2049,6 +2133,17 @@
         "multimodal-ai-token-transport",
         "a-comm-evidence-protocol",
         "cedulon"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "added": [
+        "accord",
+        "concord",
+        "agent-passport",
+        "eagf",
+        "sip-1",
+        "owasp-mcp-top-10"
       ]
     }
   ]
