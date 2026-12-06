@@ -1,6 +1,6 @@
 # AI Standards Tracker
 
-> Every open standard for AI agents from the big tech companies (111 as of 2026-12-05), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
+> Every open standard for AI agents from the big tech companies (117 as of 2026-12-06), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
 
 How to use this file: when helping with an agent, AI app, tool integration, payments by agents, agent identity or AI content, check this list for a standard that fits before inventing a custom approach. Cite the standard's link. Each line below is: name, what it does, who backs it, status.
 
@@ -43,6 +43,8 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [Agent Router](https://theagentrouter.ai): Envoy-based AI and MCP gateway defining Kubernetes routing, security and token-quota APIs across model providers and tool servers. Backed by Bloomberg, Tetrate, Netflix, AMD, Nutanix, Tencent Cloud. AAIF (Linux Foundation). Status: Joined AAIF Sep 10, 2026 (formerly Envoy AI Gateway); v1.3.0 released Nov 18, 2026.
 - [MCP Bundles (.mcpb)](https://github.com/modelcontextprotocol/mcpb): ZIP archive and manifest.json package format for one-click installation of local Node.js, Python or binary MCP servers across desktop AI clients. Backed by Anthropic, Microsoft, MCP project. MCP project (AAIF). Status: Adopted by MCP project Nov 21, 2025; manifest schema v0.3 stable, v0.4 experimental; CLI v2.1.2 (Dec 4, 2025).
 - [Agent Skills Discovery (/.well-known/agent-skills)](https://github.com/cloudflare/agent-skills-discovery-rfc): Publishes a JSON index at /.well-known/agent-skills/index.json so agents can discover and verify SKILL.md files and skill archives by SHA-256 digest. Backed by Cloudflare. Cloudflare (Apache 2.0). Status: Draft v0.2.0 (updated Mar 12, 2026; published Jan 17, 2026).
+- [ACCORD](https://ioc-project.github.io/cognition-protocols/protocols/accord/): Lets agents agree on the task, terminology and acceptance criteria in a shared intent contract before work begins. Backed by Cisco. Internet of Cognition (Outshift by Cisco). Status: Open protocol and reference implementation released Oct 27, 2026.
+- [CONCORD](https://github.com/ioc-project/cognition-protocols/releases/tag/concord-spec-v0.1.0): Lets agents compare competing proposals and records whether the selected outcome meets every participant's acceptance threshold. Backed by Cisco. Internet of Cognition (Outshift by Cisco). Status: Spec v0.1.0 released Nov 27, 2026.
 
 ## Agent UI
 
@@ -85,6 +87,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [KYA-OS (Know Your Agent Operating System)](https://github.com/decentralized-identity/kya-os-mcp): Protocol layer giving AI agents DIDs, W3C Verifiable Credential delegation chains and detached JWS proofs for MCP tool calls. Backed by Decentralized Identity Foundation, Vouched. Decentralized Identity Foundation (Trusted AI Agents WG). Status: Spec v1.0.0 stable (Jul 29, 2026); @kya-os/mcp v1.26.0 (Nov 20, 2026).
 - [AuthZEN Access Request and Approval Profile (AARP)](https://openid.github.io/authzen/authzen-access-request-approval-profile-1_0.html): Extends OpenID AuthZEN so autonomous agents and apps can turn a requestable policy denial into an asynchronous approval task and re-evaluate access at enforcement time. Backed by OpenID Foundation, Okta, SailPoint, Cerbos, Axiomatics. OpenID Foundation (AuthZEN WG). Status: Working Group Draft 1 updated Nov 23, 2026 (approved Jun 15, 2026); Actor Delegation companion draft Nov 23, 2026.
 - [ERC-8004: Trustless Agents](https://eips.ethereum.org/EIPS/eip-8004): Defines on-chain Identity, Reputation and Validation registries plus an agent registration JSON file linking MCP, A2A, OASF and DID endpoints. Backed by MetaMask, Ethereum Foundation, Google, Coinbase. Ethereum (Standards Track ERC). Status: Draft ERC (proposed Aug 13, 2025); Identity and Reputation registries live on Ethereum Mainnet, Base and L2s (2026).
+- [Agent Passports and Delegation Receipts](https://datatracker.ietf.org/doc/draft-le-agent-passport/): Defines signed agent passports and delegation receipts so an HTTP recipient can verify the agent's controller, build and delegated authority. Backed by Redthread Security. Individual IETF submission (not working-group adopted). Status: Individual Internet-Draft -03 posted Dec 4, 2026.
 
 ## Web and content
 
@@ -126,6 +129,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [Model Cards](https://huggingface.co/docs/hub/model-cards): Documentation of a model's intended uses, limits, training data and evaluation results. Backed by Google, Hugging Face, Meta. De facto. Status: De facto; from Mitchell et al. paper (Oct 2018).
 - [ISO/IEC 23894:2023](https://www.iso.org/standard/77304.html): Guidance on managing AI-specific risks, building on ISO 31000. Backed by ISO/IEC. ISO/IEC. Status: Published Feb 2023 (Edition 1).
 - [Certified Kubernetes AI Conformance](https://github.com/cncf/k8s-ai-conformance): Certification framework and test suite verifying that a Kubernetes platform meets accelerator, inference-routing, scheduling, sandboxing and metrics requirements for AI and agentic workloads. Backed by CNCF, AWS, Google, Microsoft, Red Hat, Oracle, Alibaba. CNCF (Kubernetes AI Conformance project). Status: Launched Nov 11, 2025; 40 certified platforms (Nov 2026); v1.37 checklist active.
+- [Enterprise Agent Governance Framework (EAGF)](https://github.com/davidrlunag/eagf-specification/blob/main/docs/CONFORMANCE.md): Defines JSON record shapes for agent authority, decisions and evidence so organizations can review what governed a delegation. Backed by Alygn (Intention Alliance Inc.). EAGF project. Status: Draft record schemas published Nov 27, 2026; individual companion Internet-Draft -04.
 
 ## Security and supply chain
 
@@ -143,6 +147,8 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [TRACE (Trust, Runtime Attestation and Compliance Evidence)](https://github.com/agentrust-io/trace-spec): Open EAT-based receipt format recording what model, runtime, policy, data class and tool calls an AI agent used in a verifiable run. Backed by Linux Foundation, Microsoft, AMD, Intel, OPAQUE. Linux Foundation (LF Projects). Status: Spec v0.2 Developer Preview; Linux Foundation project since Aug 25, 2026; AAIF Sandbox proposal under review.
 - [Agent Control Specification (ACS)](https://github.com/responsibleai/agent-control-spec): MIT-licensed policy manifest and stateless, fail-closed decision runtime contract for placing safety controls at input, tool-call and output checkpoints of any agent framework. Backed by Microsoft, IBM, Zscaler, Arize AI. Microsoft (Responsible AI open source). Status: Draft spec 0.5.0-alpha.1; release v0.4.0-beta.2 (Nov 4, 2026); announced at Build Jun 2, 2026.
 - [Agent Hooks (AGENT-HOOKS)](https://github.com/responsibleai/agent-hooks): MIT-licensed control contract defining eight agent-loop interception points, fail-closed verdicts, a host declaration schema and a conformance vector kit. Backed by Microsoft. Microsoft (Responsible AI open source). Status: Spec 0.1 and SDK v0.1.0-beta.3 released Oct 22, 2026; draft 1.1 in development.
+- [Shuliak Isolation Protocol (SIP-1)](https://datatracker.ietf.org/doc/draft-shuliak-sip-zero-egress/): Specifies how a local MCP proxy masks sensitive data, enforces tool-call policy and records auditable events without opening network sockets. Backed by Shuliak Corp. Individual IETF submission (not working-group adopted). Status: Individual Internet-Draft -01 (revision 3.1), Nov 29, 2026.
+- [OWASP MCP Top 10](https://owasp.org/projects/mcp-top-10): Catalogs ten security risks specific to MCP systems and recommends controls for developers and auditors. Backed by OWASP Foundation. OWASP Foundation. Status: 2025 edition; beta and pilot testing.
 
 ## More
 
