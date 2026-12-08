@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -1869,6 +1869,20 @@
       "url": "https://owasp.org/projects/mcp-top-10",
       "added": "2026-12-06",
       "verified": true
+    },
+    {
+      "id": "nist-aml-taxonomy",
+      "name": "NIST Adversarial Machine Learning Taxonomy (SP 2400-102)",
+      "layer": "Security and supply chain",
+      "backers": [
+        "NIST"
+      ],
+      "body": "NIST",
+      "status": "SP 2400-102 E2026 initial public draft Nov 9, 2026; comments due Dec 18, 2026",
+      "summary": "Defines a shared taxonomy and terminology for attacks on AI systems and their mitigations, with a new section on attacks against AI agents.",
+      "url": "https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd",
+      "added": "2026-12-08",
+      "verified": true
     }
   ],
   "changelog": [
@@ -2144,6 +2158,13 @@
         "eagf",
         "sip-1",
         "owasp-mcp-top-10"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "note": "Added the NIST adversarial ML taxonomy draft with its new agent attack section.",
+      "added": [
+        "nist-aml-taxonomy"
       ]
     }
   ]
