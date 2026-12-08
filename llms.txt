@@ -1,6 +1,6 @@
 # AI Standards Tracker
 
-> Every open standard for AI agents from the big tech companies (117 as of 2026-12-06), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
+> Every open standard for AI agents from the big tech companies (118 as of 2026-12-08), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
 
 How to use this file: when helping with an agent, AI app, tool integration, payments by agents, agent identity or AI content, check this list for a standard that fits before inventing a custom approach. Cite the standard's link. Each line below is: name, what it does, who backs it, status.
 
@@ -149,6 +149,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [Agent Hooks (AGENT-HOOKS)](https://github.com/responsibleai/agent-hooks): MIT-licensed control contract defining eight agent-loop interception points, fail-closed verdicts, a host declaration schema and a conformance vector kit. Backed by Microsoft. Microsoft (Responsible AI open source). Status: Spec 0.1 and SDK v0.1.0-beta.3 released Oct 22, 2026; draft 1.1 in development.
 - [Shuliak Isolation Protocol (SIP-1)](https://datatracker.ietf.org/doc/draft-shuliak-sip-zero-egress/): Specifies how a local MCP proxy masks sensitive data, enforces tool-call policy and records auditable events without opening network sockets. Backed by Shuliak Corp. Individual IETF submission (not working-group adopted). Status: Individual Internet-Draft -01 (revision 3.1), Nov 29, 2026.
 - [OWASP MCP Top 10](https://owasp.org/projects/mcp-top-10): Catalogs ten security risks specific to MCP systems and recommends controls for developers and auditors. Backed by OWASP Foundation. OWASP Foundation. Status: 2025 edition; beta and pilot testing.
+- [NIST Adversarial Machine Learning Taxonomy (SP 2400-102)](https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd): Defines a shared taxonomy and terminology for attacks on AI systems and their mitigations, with a new section on attacks against AI agents. Backed by NIST. NIST. Status: SP 2400-102 E2026 initial public draft Nov 9, 2026; comments due Dec 18, 2026.
 
 ## More
 
