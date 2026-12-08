@@ -1,5 +1,26 @@
 [
  {
+  "slug": "2026-12-08-ai-game-dev",
+  "date": "2026-12-08",
+  "title": "8 free 2026 open-source AI game-dev repos and agent skills",
+  "track": "game-ai",
+  "topic": "ai-game-dev",
+  "who": "people using AI like Claude Code to build games",
+  "count": 8,
+  "tools": [
+   "rust-blender-mcp",
+   "opengame",
+   "Game-Anything",
+   "Claude-Code-Game-Studios",
+   "blender-skills",
+   "ohmygame",
+   "skills",
+   "blender-skills"
+  ],
+  "prompt": "/goal in chatgpt):",
+  "url": "https://timothyvang.github.io/lists/2026-12-08-ai-game-dev.md"
+ },
+ {
   "slug": "2026-12-06-trending-viral",
   "date": "2026-12-06",
   "title": "8 fastest-growing GitHub tools (Dec 6, 2026)",
