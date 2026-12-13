@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-13",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -936,7 +936,7 @@
         "IETF"
       ],
       "body": "IETF (ART area)",
-      "status": "Active WG; first draft, Agentic AI Use Cases and Requirements -00 (Nov 20, 2026)",
+      "status": "Active WG; Agentic AI Use Cases and Requirements draft -01 (Dec 9, 2026)",
       "summary": "IETF working group defining a baseline agentic dialog management protocol and reference architecture.",
       "url": "https://datatracker.ietf.org/wg/agentproto/about/",
       "added": "2026-11-22",
@@ -1174,7 +1174,7 @@
         "OpenID Foundation"
       ],
       "body": "OpenID Foundation",
-      "status": "WG launched Nov 24, 2026; scope and 6 initial WG drafts adopted Nov 30, 2026",
+      "status": "Six initial WG drafts adopted Nov 30, 2026; AAuth Protocol 1.0 draft 00 published Dec 6, 2026",
       "summary": "OpenID Foundation protocol for agent identity, delegation, and cross-domain authorization with human oversight.",
       "url": "https://openid.net/wg/aauth/",
       "added": "2026-11-24",
@@ -1404,7 +1404,7 @@
         "MCP project"
       ],
       "body": "MCP project (AAIF)",
-      "status": "Stable extensions for protocol 2026-07-28; OAuth Client Credentials moved to stable Oct 23, 2026",
+      "status": "Stable for protocol 2026-07-28; 16 implementations passed all three OpenID interop flows, including Enterprise-Managed Authorization (Dec 8, 2026)",
       "summary": "Official MCP extensions for machine-to-machine OAuth 2.1 client credentials (SEP-1046) and enterprise IdP-managed access control (SEP-990).",
       "url": "https://modelcontextprotocol.io/extensions/auth/overview",
       "added": "2026-11-29",
@@ -1883,6 +1883,90 @@
       "url": "https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd",
       "added": "2026-12-08",
       "verified": true
+    },
+    {
+      "id": "a2a-shared-task",
+      "name": "A2A Shared Task",
+      "layer": "Agent protocols",
+      "backers": [
+        "A2A project"
+      ],
+      "body": "A2A project (AAIF)",
+      "status": "Experimental v1 extension; moved to a dedicated repository Dec 9, 2026",
+      "summary": "Lets several clients contribute to one running agent task and identifies the sender of each message.",
+      "url": "https://github.com/a2aproject/experimental-ext-collaborative-task/blob/main/spec/v1/a2a-shared-task.md",
+      "added": "2026-12-13",
+      "verified": true
+    },
+    {
+      "id": "a2a-collaborative-task",
+      "name": "A2A Collaborative Task",
+      "layer": "Agent protocols",
+      "backers": [
+        "A2A project"
+      ],
+      "body": "A2A project (AAIF)",
+      "status": "Experimental v1 extension; moved to a dedicated repository Dec 9, 2026",
+      "summary": "Defines how a relay passes each agent's output to the other agents in a shared session.",
+      "url": "https://github.com/a2aproject/experimental-ext-collaborative-task/blob/main/spec/v1/a2a-collaborative-task.md",
+      "added": "2026-12-13",
+      "verified": true
+    },
+    {
+      "id": "swarm-md",
+      "name": "SWARM.md (Pi Swarm)",
+      "layer": "Agent protocols",
+      "backers": [
+        "Hugging Face"
+      ],
+      "body": "Hugging Face",
+      "status": "File convention introduced Dec 10, 2026",
+      "summary": "Defines Markdown sections and placeholders for a team's shared instructions, agent roles and coordination messages.",
+      "url": "https://github.com/huggingface/pi-swarm/blob/main/docs/swarm-md.md",
+      "added": "2026-12-13",
+      "verified": true
+    },
+    {
+      "id": "agent-exchange-protocol",
+      "name": "Agent Exchange Protocol (AEP)",
+      "layer": "Agent protocols",
+      "backers": [
+        "Dunia Labs"
+      ],
+      "body": "AEP project",
+      "status": "First public version 0.1.0 (Dec 10, 2026)",
+      "summary": "Defines how agents discover one another, exchange signed messages through mailboxes and negotiate agreements.",
+      "url": "https://aep.dunia.org/spec/core",
+      "added": "2026-12-13",
+      "verified": true
+    },
+    {
+      "id": "agentic-commerce-receipt",
+      "name": "Agentic Commerce Receipt (ACR)",
+      "layer": "Commerce and payments",
+      "backers": [
+        "FractalAI"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Individual Internet-Draft -00 (Dec 12, 2026)",
+      "summary": "Defines a signed receipt linking an agent's action to its authorization, model, payment evidence and outcome.",
+      "url": "https://datatracker.ietf.org/doc/draft-romo-scitt-agentic-commerce-receipts/",
+      "added": "2026-12-13",
+      "verified": true
+    },
+    {
+      "id": "agent-authority-record",
+      "name": "Agent Authority at the Moment of Action (Verdict Record Profile)",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Sencor AI"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Experimental individual Internet-Draft -00 (Dec 9, 2026)",
+      "summary": "Defines how to check signed grants, revocations and timestamps to determine whether an agent had authority when it acted.",
+      "url": "https://datatracker.ietf.org/doc/draft-wright-agent-authority-record/",
+      "added": "2026-12-13",
+      "verified": true
     }
   ],
   "changelog": [
@@ -2165,6 +2249,22 @@
       "note": "Added the NIST adversarial ML taxonomy draft with its new agent attack section.",
       "added": [
         "nist-aml-taxonomy"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "added": [
+        "a2a-shared-task",
+        "a2a-collaborative-task",
+        "swarm-md",
+        "agent-exchange-protocol",
+        "agentic-commerce-receipt",
+        "agent-authority-record"
+      ],
+      "updated": [
+        "ietf-agentproto",
+        "openid-aauth",
+        "mcp-auth"
       ]
     }
   ]
