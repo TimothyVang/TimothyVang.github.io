@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -825,7 +825,7 @@
         "Cursor"
       ],
       "body": "Zed Industries and JetBrains (Apache 2.0)",
-      "status": "Schema v1.35.0 and v2.0.0-beta.4 (Nov 23, 2026); supported in Zed and JetBrains IDEs",
+      "status": "Schema v1.38.0 and v2.0.0-beta.7 (Dec 11, 2026); supported in Zed and JetBrains IDEs",
       "summary": "Any coding agent works inside any editor, like LSP for agents.",
       "url": "https://agentclientprotocol.com",
       "added": "2026-11-22",
@@ -1967,6 +1967,45 @@
       "url": "https://datatracker.ietf.org/doc/draft-wright-agent-authority-record/",
       "added": "2026-12-13",
       "verified": true
+    },
+    {
+      "id": "craft-sharing-protocol",
+      "name": "Craft Sharing Protocol (CSP)",
+      "layer": "Agent protocols",
+      "backers": [
+        "ServiceNow",
+        "Google Cloud",
+        "IBM",
+        "Box",
+        "Replit",
+        "Accenture",
+        "Deloitte",
+        "EY"
+      ],
+      "body": "ServiceNow (Apache 2.0)",
+      "status": "Spec v0.19.0 released Dec 9, 2026",
+      "summary": "Agents capture, verify and share organizational lessons as versioned crafts across tools and stores.",
+      "url": "https://craftsharingprotocol.org/specification",
+      "added": "2026-12-14",
+      "verified": true
+    },
+    {
+      "id": "workload-authorization-grant",
+      "name": "Workload Authorization Grant (WAG)",
+      "layer": "Identity and auth",
+      "backers": [
+        "Anthropic",
+        "OpenAI",
+        "Okta",
+        "Ping Identity",
+        "Defakto"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Individual Internet-Draft -02 (Nov 2, 2026); launched in beta by Anthropic Dec 8, 2026",
+      "summary": "An OAuth JWT authorization grant giving each AI agent workload a traceable credential without per-agent client registration.",
+      "url": "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/",
+      "added": "2026-12-14",
+      "verified": true
     }
   ],
   "changelog": [
@@ -2265,6 +2304,16 @@
         "ietf-agentproto",
         "openid-aauth",
         "mcp-auth"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "added": [
+        "craft-sharing-protocol",
+        "workload-authorization-grant"
+      ],
+      "updated": [
+        "agent-client-protocol"
       ]
     }
   ]
