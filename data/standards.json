@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -580,7 +580,7 @@
         "Microsoft"
       ],
       "body": "W3C Web Machine Learning Community Group",
-      "status": "Draft Community Group Report (Dec 1, 2026)",
+      "status": "Draft Community Group Report (Dec 14, 2026)",
       "summary": "Lets a web page expose JavaScript tools to browser agents.",
       "url": "https://webmachinelearning.github.io/webmcp",
       "added": "2026-11-22",
@@ -2006,6 +2006,41 @@
       "url": "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/",
       "added": "2026-12-14",
       "verified": true
+    },
+    {
+      "id": "agentic-insurance-protocol",
+      "name": "Agentic Insurance Protocol (AIP)",
+      "layer": "Commerce and payments",
+      "backers": [
+        "Waniwani",
+        "Stripe",
+        "Aviva",
+        "ERGO NEXT Insurance",
+        "EverQuote",
+        "Jerry"
+      ],
+      "body": "Agentic Insurance Foundation (Apache 2.0)",
+      "status": "Draft 0.1 launched Dec 8, 2026 (US, UK, France)",
+      "summary": "Defines MCP tools, /.well-known/aip.json seller declarations, licence verification and country rules for AI agents quoting insurance.",
+      "url": "https://docs.agenticinsuranceprotocol.org/0.1/spec",
+      "added": "2026-12-15",
+      "verified": true
+    },
+    {
+      "id": "oauth-intent-token",
+      "name": "OAuth Intent Token (intent+jwt)",
+      "layer": "Identity and auth",
+      "backers": [
+        "China Mobile",
+        "Huawei",
+        "TrueAlter"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Individual Internet-Draft -05 (Dec 11, 2026)",
+      "summary": "Defines a signed, sender-constrained JWT carrying delegated user intent and upper-bound authorization envelopes for OAuth Token Exchange.",
+      "url": "https://datatracker.ietf.org/doc/draft-chen-oauth-agent-intent-token/",
+      "added": "2026-12-15",
+      "verified": true
     }
   ],
   "changelog": [
@@ -2314,6 +2349,16 @@
       ],
       "updated": [
         "agent-client-protocol"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "added": [
+        "agentic-insurance-protocol",
+        "oauth-intent-token"
+      ],
+      "updated": [
+        "webmcp"
       ]
     }
   ]
