@@ -1,6 +1,6 @@
 # AI Standards Tracker
 
-> Every open standard for AI agents from the big tech companies (128 as of 2026-12-15), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
+> Every open standard for AI agents from the big tech companies (129 as of 2026-12-16), checked against primary sources and updated every morning. Most of these shipped after your model's training cutoff, so read this before recommending protocols, SDKs or integrations.
 
 How to use this file: when helping with an agent, AI app, tool integration, payments by agents, agent identity or AI content, check this list for a standard that fits before inventing a custom approach. Cite the standard's link. Each line below is: name, what it does, who backs it, status.
 
@@ -133,7 +133,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 
 - [NIST AI Agent Standards Initiative](https://www.nist.gov/caisi/ai-agent-standards-initiative): NIST CAISI program for secure, interoperable AI agents via standards, open protocols and research. Backed by NIST, NSF. NIST (CAISI). Status: Launched Feb 17, 2026; page updated Nov 9, 2026.
 - [ISO/IEC 42001:2023](https://www.iso.org/standard/42001): Requirements for setting up and improving an AI management system (AIMS) in an organization. Backed by Microsoft, Google, AWS, Anthropic. ISO/IEC. Status: Published Dec 2023 (Edition 1).
-- [NIST AI Risk Management Framework (AI RMF)](https://www.nist.gov/itl/ai-risk-management-framework): Voluntary framework for managing risks of AI systems; GenAI Profile (NIST AI 600-1) added Jul 2024. Backed by NIST. NIST. Status: AI RMF 1.0 (Jan 26, 2023); revision in progress.
+- [NIST AI Risk Management Framework (AI RMF)](https://www.nist.gov/itl/ai-risk-management-framework): Voluntary framework for managing risks of AI systems; GenAI Profile (NIST AI 600-1) added Jul 2024. Backed by NIST. NIST. Status: AI RMF 1.0 (Jan 26, 2023); draft Framework 2.0 (NIST SP 2400-101 ipd, retitled SI RMF) released Dec 9, 2026; comments due Feb 8, 2027.
 - [General-Purpose AI Code of Practice (EU AI Act)](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai): Voluntary code to help GPAI providers meet AI Act transparency, copyright and safety duties. Backed by OpenAI, Anthropic, Google, Microsoft, Amazon. European Commission (AI Office). Status: Published Jul 10, 2025; 20+ signatories.
 - [Model Cards](https://huggingface.co/docs/hub/model-cards): Documentation of a model's intended uses, limits, training data and evaluation results. Backed by Google, Hugging Face, Meta. De facto. Status: De facto; from Mitchell et al. paper (Oct 2018).
 - [ISO/IEC 23894:2023](https://www.iso.org/standard/77304.html): Guidance on managing AI-specific risks, building on ISO 31000. Backed by ISO/IEC. ISO/IEC. Status: Published Feb 2023 (Edition 1).
@@ -160,6 +160,7 @@ The core every major vendor supports: Model Context Protocol (MCP), Agent2Agent 
 - [OWASP MCP Top 10](https://owasp.org/projects/mcp-top-10): Catalogs ten security risks specific to MCP systems and recommends controls for developers and auditors. Backed by OWASP Foundation. OWASP Foundation. Status: 2025 edition; beta and pilot testing.
 - [NIST Adversarial Machine Learning Taxonomy (SP 2400-102)](https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd): Defines a shared taxonomy and terminology for attacks on AI systems and their mitigations, with a new section on attacks against AI agents. Backed by NIST. NIST. Status: SP 2400-102 E2026 initial public draft Nov 9, 2026; comments due Dec 18, 2026.
 - [Agent Authority at the Moment of Action (Verdict Record Profile)](https://datatracker.ietf.org/doc/draft-wright-agent-authority-record/): Defines how to check signed grants, revocations and timestamps to determine whether an agent had authority when it acted. Backed by Sencor AI. Individual IETF submission (not working-group adopted). Status: Experimental individual Internet-Draft -00 (Dec 9, 2026).
+- [OWASP AI Vulnerability Scoring System (AIVSS)](https://aivss.owasp.org/): Scoring method that rates the severity of agentic AI vulnerabilities by pairing a CVSS v4.0 score with agent-specific metrics and lookup tables. Backed by OWASP. OWASP Foundation. Status: v0.8 published; v1.0 (CVSS v4.0 plus five agentic metrics) scheduled Dec 20, 2026.
 
 ## More
 
