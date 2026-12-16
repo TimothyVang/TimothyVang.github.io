@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -787,7 +787,7 @@
         "NIST"
       ],
       "body": "NIST",
-      "status": "AI RMF 1.0 (Jan 26, 2023); revision in progress",
+      "status": "AI RMF 1.0 (Jan 26, 2023); draft Framework 2.0 (NIST SP 2400-101 ipd, retitled SI RMF) released Dec 9, 2026; comments due Feb 8, 2027",
       "summary": "Voluntary framework for managing risks of AI systems; GenAI Profile (NIST AI 600-1) added Jul 2024.",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
       "added": "2026-11-22",
@@ -2041,6 +2041,20 @@
       "url": "https://datatracker.ietf.org/doc/draft-chen-oauth-agent-intent-token/",
       "added": "2026-12-15",
       "verified": true
+    },
+    {
+      "id": "owasp-aivss",
+      "name": "OWASP AI Vulnerability Scoring System (AIVSS)",
+      "layer": "Security and supply chain",
+      "backers": [
+        "OWASP"
+      ],
+      "body": "OWASP Foundation",
+      "status": "v0.8 published; v1.0 (CVSS v4.0 plus five agentic metrics) scheduled Dec 20, 2026",
+      "summary": "Scoring method that rates the severity of agentic AI vulnerabilities by pairing a CVSS v4.0 score with agent-specific metrics and lookup tables.",
+      "url": "https://aivss.owasp.org/",
+      "added": "2026-12-16",
+      "verified": true
     }
   ],
   "changelog": [
@@ -2359,6 +2373,16 @@
       ],
       "updated": [
         "webmcp"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Added OWASP AIVSS; NIST released a draft 2.0 revision of the AI RMF for comment.",
+      "added": [
+        "owasp-aivss"
+      ],
+      "updated": [
+        "nist-ai-rmf"
       ]
     }
   ]
