@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -252,7 +252,7 @@
         "OpenAI"
       ],
       "body": "MCP project (AAIF)",
-      "status": "First official MCP extension; stable 2026-01-26; ext-apps v2.1.0 (Nov 10, 2026) adds WebMCP bridge",
+      "status": "First official MCP extension; stable 2026-01-26; ext-apps v2.2.0 (Dec 16, 2026) adds View state persistence, tool entrypoints and resource display modes",
       "summary": "MCP servers render interactive UI inside the host chat.",
       "url": "https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/",
       "added": "2026-11-22",
@@ -825,7 +825,7 @@
         "Cursor"
       ],
       "body": "Zed Industries and JetBrains (Apache 2.0)",
-      "status": "Schema v1.38.0 and v2.0.0-beta.7 (Dec 11, 2026); supported in Zed and JetBrains IDEs",
+      "status": "Schema v1.39.0 and v2.0.0-beta.8 (Dec 16, 2026); supported in Zed and JetBrains IDEs",
       "summary": "Any coding agent works inside any editor, like LSP for agents.",
       "url": "https://agentclientprotocol.com",
       "added": "2026-11-22",
@@ -908,7 +908,7 @@
         "Red Hat"
       ],
       "body": "AGNTCY (LF Projects, Linux Foundation)",
-      "status": "v1.1.0 released Jul 10, 2026; Apache 2.0, schema server live",
+      "status": "v1.2.0 released Dec 17, 2026 (adds AI Catalog module); Apache 2.0, schema server live",
       "summary": "Standard schema for describing AI agents' capabilities, interactions and metadata.",
       "url": "https://github.com/agntcy/oasf",
       "added": "2026-11-22",
@@ -1780,7 +1780,7 @@
         "Verax Teknoloji"
       ],
       "body": "Individual IETF submission (not working-group adopted)",
-      "status": "Individual Internet-Draft -07, Dec 5, 2026",
+      "status": "Individual Internet-Draft -08, Dec 6, 2026",
       "summary": "Defines signed receipts for AI agent spending and a way to compare them with payment rail records to detect missing or mismatched receipts.",
       "url": "https://datatracker.ietf.org/doc/draft-dogru-cedulon-core/",
       "added": "2026-12-05",
@@ -1948,7 +1948,7 @@
         "FractalAI"
       ],
       "body": "Individual IETF submission (not working-group adopted)",
-      "status": "Individual Internet-Draft -00 (Dec 12, 2026)",
+      "status": "Individual Internet-Draft -01 (Dec 17, 2026)",
       "summary": "Defines a signed receipt linking an agent's action to its authorization, model, payment evidence and outcome.",
       "url": "https://datatracker.ietf.org/doc/draft-romo-scitt-agentic-commerce-receipts/",
       "added": "2026-12-13",
@@ -2054,6 +2054,36 @@
       "summary": "Scoring method that rates the severity of agentic AI vulnerabilities by pairing a CVSS v4.0 score with agent-specific metrics and lookup tables.",
       "url": "https://aivss.owasp.org/",
       "added": "2026-12-16",
+      "verified": true
+    },
+    {
+      "id": "agent-directive-signing",
+      "name": "Cryptographic Signing and Verification of Agent Directives",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Keyfactor",
+        "Microsoft",
+        "AKAYLA"
+      ],
+      "body": "Individual IETF submission aimed at the WIMSE WG (not working-group adopted)",
+      "status": "Individual Internet-Draft -00 (Dec 18, 2026); companion to WIMSE AIMS",
+      "summary": "Profiles JWS and CMS signatures so an agent can check that the directives it receives are authentic, unaltered and fresh before acting on them.",
+      "url": "https://datatracker.ietf.org/doc/draft-kmbr-wimse-agent-directive-signing/",
+      "added": "2026-12-19",
+      "verified": true
+    },
+    {
+      "id": "ai-inference-receipt",
+      "name": "Signed Receipts for AI Inference",
+      "layer": "Security and supply chain",
+      "backers": [
+        "MATEIAM Company Limited"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Individual Internet-Draft -00 (Dec 18, 2026)",
+      "summary": "Defines an Ed25519-signed JSON receipt that commits to the model weights, engine build, input, decoding parameters and output of one inference run, plus hash logs and verification levels.",
+      "url": "https://datatracker.ietf.org/doc/draft-wick-ai-inference-receipt/",
+      "added": "2026-12-19",
       "verified": true
     }
   ],
@@ -2383,6 +2413,21 @@
       ],
       "updated": [
         "nist-ai-rmf"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "note": "Added two IETF drafts on signed agent directives and signed inference receipts; OASF 1.2.0 and MCP Apps 2.2.0 released.",
+      "added": [
+        "agent-directive-signing",
+        "ai-inference-receipt"
+      ],
+      "updated": [
+        "mcp-apps",
+        "agent-client-protocol",
+        "oasf",
+        "cedulon",
+        "agentic-commerce-receipt"
       ]
     }
   ]
