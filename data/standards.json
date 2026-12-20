@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -105,9 +105,9 @@
         "Meta"
       ],
       "body": "AAIF (Linux Foundation)",
-      "status": "Joined AAIF Oct 22, 2026",
+      "status": "v1.1.0 released Dec 17, 2026; joined AAIF Oct 22, 2026",
       "summary": "Standard environments for agent RL training and evals.",
-      "url": "https://aaif.io/news/agentic-ai-foundation-announces-four-new-projects",
+      "url": "https://github.com/openenv/OpenEnv/releases/tag/v1.1.0",
       "added": "2026-11-22",
       "verified": true
     },
@@ -825,7 +825,7 @@
         "Cursor"
       ],
       "body": "Zed Industries and JetBrains (Apache 2.0)",
-      "status": "Schema v1.39.0 and v2.0.0-beta.8 (Dec 16, 2026); supported in Zed and JetBrains IDEs",
+      "status": "Session options stabilized Dec 15, 2026; schema v1.39.0 and v2.0.0-beta.8 (Dec 16, 2026)",
       "summary": "Any coding agent works inside any editor, like LSP for agents.",
       "url": "https://agentclientprotocol.com",
       "added": "2026-11-22",
@@ -2050,8 +2050,8 @@
         "OWASP"
       ],
       "body": "OWASP Foundation",
-      "status": "v0.8 published; v1.0 (CVSS v4.0 plus five agentic metrics) scheduled Dec 20, 2026",
-      "summary": "Scoring method that rates the severity of agentic AI vulnerabilities by pairing a CVSS v4.0 score with agent-specific metrics and lookup tables.",
+      "status": "v0.8 published Mar 19, 2026; v1.0 specification dated Dec 22, 2026",
+      "summary": "Defines a scoring method for rating the severity of vulnerabilities in agentic AI systems.",
       "url": "https://aivss.owasp.org/",
       "added": "2026-12-16",
       "verified": true
@@ -2084,6 +2084,66 @@
       "summary": "Defines an Ed25519-signed JSON receipt that commits to the model weights, engine build, input, decoding parameters and output of one inference run, plus hash logs and verification levels.",
       "url": "https://datatracker.ietf.org/doc/draft-wick-ai-inference-receipt/",
       "added": "2026-12-19",
+      "verified": true
+    },
+    {
+      "id": "agent-execution-protocol",
+      "name": "Agent Execution Protocol (SOOS AEP)",
+      "layer": "Agent protocols",
+      "backers": [
+        "MyAuberge K.K."
+      ],
+      "body": "Sovereign Object OS Project (MyAuberge K.K.)",
+      "status": "Individual Internet-Draft -05 (Dec 13, 2026); not working-group adopted",
+      "summary": "Defines how an AI agent exchanges context, proposed actions and policy decisions with an enforcement component during each execution cycle.",
+      "url": "https://soosproject.ai/drafts/aep",
+      "added": "2026-12-20",
+      "verified": true
+    },
+    {
+      "id": "legal-context-protocol",
+      "name": "Legal Context Protocol (LCP)",
+      "layer": "Commerce and payments",
+      "backers": [
+        "Integra Ledger",
+        "AAA-ICDR"
+      ],
+      "body": "Legal Context Protocol Technical Steering Committee",
+      "status": "Draft v1.0 released for community review Jun 24, 2026",
+      "summary": "Defines a well-known JSON document that lets agents discover the legal terms for a transaction.",
+      "url": "https://github.com/legal-context-protocol/legal-context-protocol",
+      "added": "2026-12-20",
+      "verified": true
+    },
+    {
+      "id": "agent-baseline",
+      "name": "Agent Baseline",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Keycard",
+        "Docker",
+        "Snyk"
+      ],
+      "body": "Agent Baseline project maintainers",
+      "status": "v1.0 draft published Jul 30, 2026; comment period closed Sep 30, 2026",
+      "summary": "Defines 35 security controls for discovering enterprise AI agents, limiting and authorizing their actions, validating outcomes, observing activity and responding to incidents.",
+      "url": "https://agentbaseline.org/",
+      "added": "2026-12-20",
+      "verified": true
+    },
+    {
+      "id": "shared-ai-findings-exchange",
+      "name": "Shared AI Findings Exchange (SAFE)",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Open Secure AI Alliance",
+        "Linux Foundation"
+      ],
+      "body": "Open Secure AI Alliance SAFE Working Group",
+      "status": "Approved; v1.0 governance document dated Oct 21, 2026",
+      "summary": "Defines common requirements for reporting and reviewing AI incidents and near misses, preserving evidence and sharing defensive findings.",
+      "url": "https://github.com/OpenSecureAIAlliance/wg-safe/blob/main/SAFE.md",
+      "added": "2026-12-20",
       "verified": true
     }
   ],
@@ -2428,6 +2488,20 @@
         "oasf",
         "cedulon",
         "agentic-commerce-receipt"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "added": [
+        "agent-execution-protocol",
+        "legal-context-protocol",
+        "agent-baseline",
+        "shared-ai-findings-exchange"
+      ],
+      "updated": [
+        "openenv",
+        "agent-client-protocol",
+        "owasp-aivss"
       ]
     }
   ]
