@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -140,7 +140,7 @@
         "Huawei"
       ],
       "body": "AAIF (Linux Foundation)",
-      "status": "Joined AAIF Jun 4, 2026; v1.8.1 released Dec 1, 2026",
+      "status": "Joined AAIF Jun 4, 2026; v1.8.1 released Dec 1, 2026; v1.9.0-alpha.1 pre-release Dec 19, 2026",
       "summary": "Open source proxy for MCP and A2A traffic between agents, tools and models.",
       "url": "https://agentgateway.dev",
       "added": "2026-11-22",
@@ -1836,7 +1836,7 @@
         "Alygn (Intention Alliance Inc.)"
       ],
       "body": "EAGF project",
-      "status": "Draft record schemas published Nov 27, 2026; individual companion Internet-Draft -04",
+      "status": "Draft record schemas published Nov 27, 2026; individual companion Internet-Draft -05 (Dec 16, 2026)",
       "summary": "Defines JSON record shapes for agent authority, decisions and evidence so organizations can review what governed a delegation.",
       "url": "https://github.com/davidrlunag/eagf-specification/blob/main/docs/CONFORMANCE.md",
       "added": "2026-12-06",
@@ -2144,6 +2144,66 @@
       "summary": "Defines common requirements for reporting and reviewing AI incidents and near misses, preserving evidence and sharing defensive findings.",
       "url": "https://github.com/OpenSecureAIAlliance/wg-safe/blob/main/SAFE.md",
       "added": "2026-12-20",
+      "verified": true
+    },
+    {
+      "id": "oauth-actor-profile",
+      "name": "OAuth Actor Profile for Delegation",
+      "layer": "Identity and auth",
+      "backers": [
+        "IETF OAuth WG"
+      ],
+      "body": "IETF OAuth WG",
+      "status": "WG draft -00 adopted Dec 18, 2026",
+      "summary": "Profiles the OAuth act claim with issuer-scoped actor identifiers, delegation chains and entity-type labels such as ai_agent across JWT grants, access tokens and Transaction Tokens.",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/",
+      "added": "2026-12-21",
+      "verified": true
+    },
+    {
+      "id": "opensharing",
+      "name": "OpenSharing",
+      "layer": "Model formats and APIs",
+      "backers": [
+        "Databricks",
+        "Linux Foundation",
+        "SAP",
+        "Stripe"
+      ],
+      "body": "Linux Foundation (LF AI & Data)",
+      "status": "Linux Foundation project since Jun 10, 2026; reference server v0.1.1 released Nov 16, 2026",
+      "summary": "Vendor-neutral REST and credential-vending protocol for zero-copy sharing of Agent Skills, ML models, volumes and tables across platforms.",
+      "url": "https://opensharing.io/",
+      "added": "2026-12-21",
+      "verified": true
+    },
+    {
+      "id": "owasp-personal-agent-top-10",
+      "name": "OWASP Top 10 for Personal AI Agents (PAA10)",
+      "layer": "Security and supply chain",
+      "backers": [
+        "OWASP Foundation",
+        "Alice"
+      ],
+      "body": "OWASP Foundation",
+      "status": "Draft v0.1 announced for public review Dec 16, 2026",
+      "summary": "Catalogs ten security risk areas, control duties and repeatable test scenarios for autonomous personal AI agents acting across a user's accounts.",
+      "url": "https://owasp.github.io/Top-10-for-Personal-Agents/",
+      "added": "2026-12-21",
+      "verified": true
+    },
+    {
+      "id": "owasp-agentic-skills-top-10",
+      "name": "OWASP Agentic Skills Top 10 (AST10)",
+      "layer": "Security and supply chain",
+      "backers": [
+        "OWASP Foundation"
+      ],
+      "body": "OWASP Foundation",
+      "status": "OWASP Incubator project; v1.0 whitepaper published (2026), CTF WG launched Dec 10, 2026",
+      "summary": "Catalogs the ten main security risks and mitigations for AI agent skills, covering malicious skills, supply-chain compromise and weak isolation.",
+      "url": "https://owasp.github.io/www-project-agentic-skills-top-10/",
+      "added": "2026-12-21",
       "verified": true
     }
   ],
@@ -2502,6 +2562,20 @@
         "openenv",
         "agent-client-protocol",
         "owasp-aivss"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "note": "Added IETF OAuth Actor Profile, Linux Foundation OpenSharing and two OWASP agent security Top 10 catalogs.",
+      "added": [
+        "oauth-actor-profile",
+        "opensharing",
+        "owasp-personal-agent-top-10",
+        "owasp-agentic-skills-top-10"
+      ],
+      "updated": [
+        "agentgateway",
+        "eagf"
       ]
     }
   ]
