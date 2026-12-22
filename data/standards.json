@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -726,7 +726,7 @@
         "NVIDIA"
       ],
       "body": "LF AI & Data Foundation (graduated project)",
-      "status": "Stable; v1.23.2 (Oct 6, 2026)",
+      "status": "Stable; v1.24.0 with opset 29 (Dec 18, 2026)",
       "summary": "Open format defining an extensible computation graph and standard operators for portable ML models.",
       "url": "https://onnx.ai",
       "added": "2026-11-22",
@@ -922,7 +922,7 @@
         "ANP Open Source Community"
       ],
       "body": "ANP Open Source Community (linked W3C AI Agent Protocol CG)",
-      "status": "ANP 1.2 spec set current (2026); some parts draft",
+      "status": "ANP 1.2 spec set current (2026); W3C AI Agent Protocol CG merged its ANP-based Agent Authorization draft Dec 16, 2026",
       "summary": "Open protocol stack for agent identity (did:wba), discovery, messaging and payment.",
       "url": "https://agent-network-protocol.com",
       "added": "2026-11-22",
@@ -1404,7 +1404,7 @@
         "MCP project"
       ],
       "body": "MCP project (AAIF)",
-      "status": "Stable for protocol 2026-07-28; 16 implementations passed all three OpenID interop flows, including Enterprise-Managed Authorization (Dec 8, 2026)",
+      "status": "Stable for protocol 2026-07-28; 16 implementations passed all three OpenID interop flows (Dec 8, 2026); second interop event announced Dec 21, 2026, testing Jan to Mar 2027",
       "summary": "Official MCP extensions for machine-to-machine OAuth 2.1 client credentials (SEP-1046) and enterprise IdP-managed access control (SEP-990).",
       "url": "https://modelcontextprotocol.io/extensions/auth/overview",
       "added": "2026-11-29",
@@ -1496,7 +1496,7 @@
         "Vouched"
       ],
       "body": "Decentralized Identity Foundation (Trusted AI Agents WG)",
-      "status": "Spec v1.0.0 stable (Jul 29, 2026); @kya-os/mcp v1.26.0 (Nov 20, 2026)",
+      "status": "Spec v1.0.0 stable (Jul 29, 2026); @kya-os/mcp v1.30.0 (Dec 15, 2026)",
       "summary": "Protocol layer giving AI agents DIDs, W3C Verifiable Credential delegation chains and detached JWS proofs for MCP tool calls.",
       "url": "https://github.com/decentralized-identity/kya-os-mcp",
       "added": "2026-11-30",
@@ -1548,7 +1548,7 @@
         "Arize AI"
       ],
       "body": "Microsoft (Responsible AI open source)",
-      "status": "Draft spec 0.5.0-alpha.1; release v0.4.0-beta.2 (Nov 4, 2026); announced at Build Jun 2, 2026",
+      "status": "Draft spec 0.5.0-alpha.1; .NET release 0.5.0-beta.3 (Dec 18, 2026); announced at Build Jun 2, 2026",
       "summary": "MIT-licensed policy manifest and stateless, fail-closed decision runtime contract for placing safety controls at input, tool-call and output checkpoints of any agent framework.",
       "url": "https://github.com/responsibleai/agent-control-spec",
       "added": "2026-12-01",
@@ -1562,7 +1562,7 @@
         "Microsoft"
       ],
       "body": "Microsoft (Responsible AI open source)",
-      "status": "Spec 0.1 and SDK v0.1.0-beta.3 released Oct 22, 2026; draft 1.1 in development",
+      "status": "Spec 0.8 released Dec 10, 2026, superseding 0.1; C# and Rust SDKs at 0.8.0-beta.1",
       "summary": "MIT-licensed control contract defining eight agent-loop interception points, fail-closed verdicts, a host declaration schema and a conformance vector kit.",
       "url": "https://github.com/responsibleai/agent-hooks",
       "added": "2026-12-02",
@@ -2050,7 +2050,7 @@
         "OWASP"
       ],
       "body": "OWASP Foundation",
-      "status": "v0.8 published Mar 19, 2026; v1.0 specification dated Dec 22, 2026",
+      "status": "v1.0 published Dec 22, 2026, replacing v0.8",
       "summary": "Defines a scoring method for rating the severity of vulnerabilities in agentic AI systems.",
       "url": "https://aivss.owasp.org/",
       "added": "2026-12-16",
@@ -2080,7 +2080,7 @@
         "MATEIAM Company Limited"
       ],
       "body": "Individual IETF submission (not working-group adopted)",
-      "status": "Individual Internet-Draft -00 (Dec 18, 2026)",
+      "status": "Individual Internet-Draft -01 (Dec 20, 2026)",
       "summary": "Defines an Ed25519-signed JSON receipt that commits to the model weights, engine build, input, decoding parameters and output of one inference run, plus hash logs and verification levels.",
       "url": "https://datatracker.ietf.org/doc/draft-wick-ai-inference-receipt/",
       "added": "2026-12-19",
@@ -2204,6 +2204,52 @@
       "summary": "Catalogs the ten main security risks and mitigations for AI agent skills, covering malicious skills, supply-chain compromise and weak isolation.",
       "url": "https://owasp.github.io/www-project-agentic-skills-top-10/",
       "added": "2026-12-21",
+      "verified": true
+    },
+    {
+      "id": "unionpay-apop",
+      "name": "Agentic Payment Open Protocol (APOP)",
+      "layer": "Commerce and payments",
+      "backers": [
+        "China UnionPay"
+      ],
+      "body": "China UnionPay",
+      "status": "Framework released Apr 2, 2026; opened to industry partners for commercial rollout Dec 21, 2026",
+      "summary": "Defines how agents, merchants and banks handle agent identity, user intent records and payment authorization on the UnionPay network.",
+      "url": "https://cn.unionpay.com/upowhtml/cn/templates/newInfo/7885004da382485e8bde5a0ba000fdd3/20261221155542.html",
+      "added": "2026-12-22",
+      "verified": true
+    },
+    {
+      "id": "aiuc-1",
+      "name": "AIUC-1",
+      "layer": "Governance",
+      "backers": [
+        "AIUC",
+        "Cisco",
+        "MITRE",
+        "Cloud Security Alliance"
+      ],
+      "body": "Artificial Intelligence Underwriting Company (AIUC-1 Consortium)",
+      "status": "Q4 2026 release (Oct 15, 2026); next quarterly release due Jan 15, 2027",
+      "summary": "Certification standard for AI agents covering data and privacy, security, safety, reliability, accountability and society, checked by accredited auditors and quarterly tests.",
+      "url": "https://standard.aiuc-1.com/learn/about",
+      "added": "2026-12-22",
+      "verified": true
+    },
+    {
+      "id": "ai-control-incidents",
+      "name": "Classifying AI Control Incidents and Their Severity",
+      "layer": "Governance",
+      "backers": [
+        "OpenAI",
+        "MITRE"
+      ],
+      "body": "OpenAI, in collaboration with MITRE",
+      "status": "Draft v0.1 published for discussion Nov 16, 2026",
+      "summary": "Defines when an uninstructed action by a model or agent counts as a control incident and rates its actual and potential impact on a five-level scale.",
+      "url": "https://openai.com/index/classifying-ai-control-incidents/",
+      "added": "2026-12-22",
       "verified": true
     }
   ],
@@ -2576,6 +2622,25 @@
       "updated": [
         "agentgateway",
         "eagf"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "note": "Added UnionPay APOP, the AIUC-1 agent certification standard and a draft AI control incident framework; OWASP AIVSS 1.0 and Agent Hooks 0.8 released.",
+      "added": [
+        "unionpay-apop",
+        "aiuc-1",
+        "ai-control-incidents"
+      ],
+      "updated": [
+        "owasp-aivss",
+        "agent-hooks",
+        "microsoft-acs",
+        "onnx",
+        "kya-os",
+        "ai-inference-receipt",
+        "anp",
+        "mcp-auth"
       ]
     }
   ]
