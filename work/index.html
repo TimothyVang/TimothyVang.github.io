@@ -208,6 +208,8 @@
     transform: translateY(-2px);
   }
   textarea.field { display: block; min-height: 96px; resize: vertical; }
+  .call { margin: 16px 0; padding: 0; border: 0; min-width: 0; }
+  .pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; margin-top: 16px; }
   .privacy { margin: 14px 0 0; color: var(--muted); font-size: 13px; }
   .btn-submit {
     width: 100%;
@@ -278,6 +280,8 @@
       <form id="f">
         <label class="field-label" for="email">Work email</label>
         <input id="email" class="field" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <label class="field-label" for="phone">Phone number</label>
+        <input id="phone" class="field" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" pattern="[+\d\(][\d\s\(\)\.\-]{5,29}" title="Phone number with area code" required>
         <label class="field-label" for="company">Company</label>
         <input id="company" class="field" name="company" type="text" autocomplete="organization" maxlength="120" required>
         <label class="field-label" for="role">Role</label>
@@ -423,10 +427,35 @@
           <option>We want a bigger build ($100,000+)</option>
           <option>Not right now</option>
         </select>
+        <fieldset id="call" class="call">
+          <label class="field-label" for="meet">How should we talk?</label>
+          <select id="meet" class="field" name="meet" required>
+            <option value="" selected disabled>Choose one</option>
+            <option>Phone call</option>
+            <option>Video call</option>
+            <option>In person</option>
+          </select>
+          <div class="pair">
+            <div>
+              <label class="field-label" for="day">Best day</label>
+              <input id="day" class="field" name="day" type="date" required>
+            </div>
+            <div>
+              <label class="field-label" for="hours">Best time</label>
+              <select id="hours" class="field" name="hours" required>
+                <option value="" selected disabled>Choose one</option>
+                <option>Morning (8 to 12)</option>
+                <option>Afternoon (12 to 5)</option>
+                <option>Evening (5 to 8)</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
         <label class="field-label" for="problem">What job costs you the most? (optional)</label>
         <textarea id="problem" class="field" name="problem" maxlength="600"></textarea>
         <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input name="src" type="hidden">
+        <input name="zone" type="hidden">
         <button id="go" class="btn btn-submit" type="submit">Request a call</button>
         <p class="privacy">Your details are used only to reply about this service.</p>
       </form>
@@ -444,7 +473,13 @@
   const f = document.getElementById('f');
   const go = document.getElementById('go');
   const result = document.getElementById('result');
+  const call = document.getElementById('call');
   f.elements.src.value = (new URLSearchParams(location.search).get('src') || '').slice(0, 30);
+  f.elements.zone.value = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+  const tomorrow = new Date(Date.now() + 86400000);
+  f.elements.day.min = [tomorrow.getFullYear(), tomorrow.getMonth() + 1, tomorrow.getDate()].map(n => String(n).padStart(2, '0')).join('-');
+  // Someone who isn't ready yet doesn't need to pick a time; disabled fields are neither required nor sent.
+  f.elements.budget.addEventListener('change', () => { call.hidden = call.disabled = f.elements.budget.value === 'Not right now'; });
 
   f.addEventListener('submit', async e => {
     e.preventDefault();
@@ -461,7 +496,7 @@
         result.className = 'err ok';
         result.textContent = form.budget === 'Not right now'
           ? 'Thanks. Get in touch when the timing is right.'
-          : "Thanks. I'll email you to set up a 20-minute call.";
+          : "Thanks. I'll contact you to confirm the time of our 20-minute call.";
         result.scrollIntoView({ block: 'center' });
       } else {
         result.textContent = reply.error;
