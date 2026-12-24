@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -580,7 +580,7 @@
         "Microsoft"
       ],
       "body": "W3C Web Machine Learning Community Group",
-      "status": "Draft Community Group Report (Dec 14, 2026)",
+      "status": "Draft Community Group Report; API reworked Dec 23, 2026 (ToolSource replaces getTools)",
       "summary": "Lets a web page expose JavaScript tools to browser agents.",
       "url": "https://webmachinelearning.github.io/webmcp",
       "added": "2026-11-22",
@@ -825,7 +825,7 @@
         "Cursor"
       ],
       "body": "Zed Industries and JetBrains (Apache 2.0)",
-      "status": "Session options stabilized Dec 15, 2026; schema v1.39.0 and v2.0.0-beta.8 (Dec 16, 2026)",
+      "status": "Session options stabilized Dec 15, 2026; schema v1.39.1 and v2.0.0-beta.9 (Dec 22, 2026)",
       "summary": "Any coding agent works inside any editor, like LSP for agents.",
       "url": "https://agentclientprotocol.com",
       "added": "2026-11-22",
@@ -1052,7 +1052,7 @@
         "MITRE"
       ],
       "body": "MITRE",
-      "status": "Monthly releases; latest v2026.11 (Nov 27, 2026)",
+      "status": "Monthly releases; latest v2026.12 (Dec 23, 2026)",
       "summary": "ATT&CK-style knowledge base of adversary tactics, techniques and case studies against AI systems.",
       "url": "https://atlas.mitre.org",
       "added": "2026-11-22",
@@ -2000,8 +2000,8 @@
         "Ping Identity",
         "Defakto"
       ],
-      "body": "Individual IETF submission (not working-group adopted)",
-      "status": "Individual Internet-Draft -02 (Nov 2, 2026); launched in beta by Anthropic Dec 8, 2026",
+      "body": "IETF WIMSE Working Group",
+      "status": "Adopted by the IETF WIMSE WG Dec 22, 2026 (draft -02); launched in beta by Anthropic Dec 8, 2026",
       "summary": "An OAuth JWT authorization grant giving each AI agent workload a traceable credential without per-agent client registration.",
       "url": "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/",
       "added": "2026-12-14",
@@ -2171,7 +2171,7 @@
         "Stripe"
       ],
       "body": "Linux Foundation (LF AI & Data)",
-      "status": "Linux Foundation project since Jun 10, 2026; reference server v0.1.1 released Nov 16, 2026",
+      "status": "Linux Foundation project since Jun 10, 2026; reference server v0.2.0 released Dec 21, 2026",
       "summary": "Vendor-neutral REST and credential-vending protocol for zero-copy sharing of Agent Skills, ML models, volumes and tables across platforms.",
       "url": "https://opensharing.io/",
       "added": "2026-12-21",
@@ -2250,6 +2250,88 @@
       "summary": "Defines when an uninstructed action by a model or agent counts as a control incident and rates its actual and potential impact on a five-level scale.",
       "url": "https://openai.com/index/classifying-ai-control-incidents/",
       "added": "2026-12-22",
+      "verified": true
+    },
+    {
+      "id": "atif",
+      "name": "Agent Trajectory Interchange Format (ATIF)",
+      "layer": "Observability",
+      "backers": [
+        "Harbor",
+        "Google",
+        "NVIDIA"
+      ],
+      "body": "Harbor project (Apache 2.0, public RFC process)",
+      "status": "v2.0 final released Dec 18, 2026, co-authored with Google",
+      "summary": "Common file format for recording AI agent runs, so any tool can debug, evaluate or train on them.",
+      "url": "https://github.com/harbor-framework/atif",
+      "added": "2026-12-23",
+      "verified": true
+    },
+    {
+      "id": "iab-openproposal",
+      "name": "OpenProposal (AAMP 3.0)",
+      "layer": "Commerce and payments",
+      "backers": [
+        "IAB Tech Lab"
+      ],
+      "body": "IAB Tech Lab",
+      "status": "v1.0 released Dec 16, 2026; only the core fields and out-of-home profile are normative; schemas pending",
+      "summary": "Shared record that a seller's agent and a buyer's agent use to describe and agree on an advertising buy.",
+      "url": "https://github.com/IABTechLab/OpenProposal",
+      "added": "2026-12-23",
+      "verified": true
+    },
+    {
+      "id": "adcp",
+      "name": "Ad Context Protocol (AdCP)",
+      "layer": "Commerce and payments",
+      "backers": [
+        "Yahoo",
+        "PubMatic",
+        "Scope3",
+        "Samba TV",
+        "LG Ads"
+      ],
+      "body": "AgenticAdvertising.org (Apache 2.0)",
+      "status": "v3.3 generally available Dec 3, 2026; patch 3.3.7 released Dec 20, 2026",
+      "summary": "Lets AI agents discover, plan, buy and measure advertising across platforms over MCP and A2A.",
+      "url": "https://github.com/adcontextprotocol/adcp",
+      "added": "2026-12-23",
+      "verified": true
+    },
+    {
+      "id": "gbz-185",
+      "name": "GB/Z 185-2026 Agent Interconnection",
+      "layer": "Agent protocols",
+      "backers": [
+        "CESI",
+        "Beijing University of Posts and Telecommunications",
+        "Huawei",
+        "Ant Group",
+        "Alibaba"
+      ],
+      "body": "Standardization Administration of China (TC28)",
+      "status": "Parts 1 to 7 published in 2026 (Part 1 on May 22); parts 8 and 9 in development; mandatory agent identity code project open for comment until Jan 1, 2027",
+      "summary": "Chinese national guidance series on how agents are identified, described, discovered, interact and call tools.",
+      "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=52A05F8113453761E06397BE0A0AFEB5",
+      "added": "2026-12-23",
+      "verified": true
+    },
+    {
+      "id": "nlip",
+      "name": "Natural Language Interaction Protocol (NLIP)",
+      "layer": "Agent protocols",
+      "backers": [
+        "Ecma International",
+        "ISO/IEC",
+        "IBM"
+      ],
+      "body": "Ecma International TC56; ISO/IEC JTC 1",
+      "status": "ECMA-430 to ECMA-434 published Dec 10, 2025; core protocol published as ISO/IEC 26637:2026 in Nov 2026",
+      "summary": "Message format and transport bindings for conversations between people and AI agents, and between agents.",
+      "url": "https://ecma-international.org/publications-and-standards/standards/ecma-430/",
+      "added": "2026-12-23",
       "verified": true
     }
   ],
@@ -2641,6 +2723,24 @@
         "ai-inference-receipt",
         "anp",
         "mcp-auth"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Added the ATIF agent trajectory format, two ad-buying agent standards, China's GB/Z 185 series and NLIP; the IETF WIMSE group adopted Workload Authorization Grant.",
+      "added": [
+        "atif",
+        "iab-openproposal",
+        "adcp",
+        "gbz-185",
+        "nlip"
+      ],
+      "updated": [
+        "workload-authorization-grant",
+        "mitre-atlas",
+        "agent-client-protocol",
+        "opensharing",
+        "webmcp"
       ]
     }
   ]
