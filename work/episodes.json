@@ -1,0 +1,136 @@
+[
+  {
+    "slug": "million-dollar-job",
+    "industry": "Every owner",
+    "title": "Find the $1M Job AI Can Do in Your Business",
+    "summary": "Multiply how often a job happens by what it costs each time. That one number tells you if AI is worth paying for.",
+    "youtube": "",
+    "date": "2027-01-12",
+    "inputs": [
+      {
+        "label": "Times this job happens in a year",
+        "value": 5000
+      },
+      {
+        "label": "What it costs you each time",
+        "value": 60,
+        "money": true
+      }
+    ],
+    "score": [
+      {
+        "label": "Questions AI answered right on a 615-page bid",
+        "value": "20 of 20"
+      },
+      {
+        "label": "Contradictions it reported in the same bid",
+        "value": "32"
+      },
+      {
+        "label": "Contradictions that held up when checked",
+        "value": "19"
+      }
+    ],
+    "sources": [
+      {
+        "name": "South Texas ISD, HVAC Projects 2026-2027, CSP 27-020",
+        "url": "https://resources.finalsite.net/images/v1792589648/stisdnet/e1yi2inknbzmggfdtvgo/CSP27-020-HVACProjects2026-2027.pdf"
+      }
+    ],
+    "sheet": {
+      "title": "test a job on AI yourself",
+      "lines": [
+        "Pick one job your team does at least once a week.",
+        "Collect ten finished examples where you already know the right answer.",
+        "Write down the right answers before you ask AI anything.",
+        "Give AI the first example and ask your question in one plain sentence. Ask it to copy the exact words it used.",
+        "Check that the copied words are really in your file. Throw away any answer where they are not.",
+        "Count right, wrong and missed for all ten.",
+        "Count what one wrong answer would cost you. If a person can catch it in a minute, start using it. If not, stop there."
+      ]
+    }
+  },
+  {
+    "slug": "contractor-bid-test",
+    "industry": "Contractors",
+    "title": "I Gave AI a 615-Page Bid. It Found 19 Contradictions",
+    "summary": "Typical estimating teams price 45% of the work they qualify for. The best price 68%. This is what the bids in between could be worth to you.",
+    "youtube": "",
+    "date": "2027-01-19",
+    "inputs": [
+      {
+        "label": "Work you're qualified to bid in a year",
+        "value": 40000000,
+        "money": true
+      },
+      {
+        "label": "Extra share of it you could bid",
+        "value": 23,
+        "percent": true
+      },
+      {
+        "label": "Share of bids you win",
+        "value": 19,
+        "percent": true
+      },
+      {
+        "label": "Your profit margin (example)",
+        "value": 15,
+        "percent": true
+      }
+    ],
+    "score": [
+      {
+        "label": "Questions answered right",
+        "value": "20 of 20"
+      },
+      {
+        "label": "Contradictions it reported",
+        "value": "32"
+      },
+      {
+        "label": "Real ones, checked against the pages",
+        "value": "19"
+      },
+      {
+        "label": "False alarms",
+        "value": "13"
+      }
+    ],
+    "sources": [
+      {
+        "name": "South Texas ISD, HVAC Projects 2026-2027, CSP 27-020",
+        "url": "https://resources.finalsite.net/images/v1792589648/stisdnet/e1yi2inknbzmggfdtvgo/CSP27-020-HVACProjects2026-2027.pdf"
+      },
+      {
+        "name": "RFP Pros survey of 312 industrial estimators, 2026",
+        "url": "https://www.thetakeoff.ai/state-of-estimation"
+      }
+    ],
+    "sheet": {
+      "title": "20 questions to ask AI about any bid",
+      "lines": [
+        "On what date and at what time are proposals due?",
+        "How must a proposal be delivered to the district?",
+        "When is the pre-bid conference for this project?",
+        "How long before the proposal deadline must a written question about the drawings or specifications reach the architect to get an addendum?",
+        "How large must the bid security (check or proposal bond) be?",
+        "Are performance and payment bonds required on this project, and for what share of the contract?",
+        "Which addenda have been issued for this project? Give their numbers and dates.",
+        "How many dollars per calendar day does the contractor pay for missing substantial completion?",
+        "By what date, or within how many calendar days of the start, must the project reach substantial completion?",
+        "What percentage of each progress payment may the owner hold back as retainage?",
+        "How much does the contractor pay the owner for each worker, for each day that worker is paid less than the prevailing wage?",
+        "What dollar limit for each occurrence must the contractor's commercial general liability insurance have?",
+        "What dollar limit for each occurrence must the contractor's umbrella or excess liability insurance have?",
+        "What work is priced as Alternate No. 1?",
+        "What dollar amount must the bid include as a contingency allowance?",
+        "How long is the warranty period on the building controls system (instrumentation and controls), and when does it start?",
+        "Which contractor must provide the testing, adjusting and balancing (TAB): the general contractor or the mechanical contractor?",
+        "Which company's building controls must be used?",
+        "Which manufacturers do the drawings and equipment schedules name?",
+        "During what hours may crews work on school days?"
+      ]
+    }
+  }
+]
