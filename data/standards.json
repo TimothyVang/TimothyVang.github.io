@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -105,9 +105,9 @@
         "Meta"
       ],
       "body": "AAIF (Linux Foundation)",
-      "status": "v1.1.0 released Dec 17, 2026; joined AAIF Oct 22, 2026",
+      "status": "v1.2.0 released Dec 24, 2026; joined AAIF Oct 22, 2026",
       "summary": "Standard environments for agent RL training and evals.",
-      "url": "https://github.com/openenv/OpenEnv/releases/tag/v1.1.0",
+      "url": "https://github.com/openenv/OpenEnv/releases/tag/v1.2.0",
       "added": "2026-11-22",
       "verified": true
     },
@@ -624,7 +624,7 @@
         "IETF"
       ],
       "body": "IETF (WIT area)",
-      "status": "Active WG; vocab draft-08 (Sep 2026), not yet an RFC",
+      "status": "Active WG; vocab draft-09 (Dec 14, 2026), not yet an RFC",
       "summary": "IETF vocabulary for AI-use preferences, attached via robots.txt and HTTP headers.",
       "url": "https://datatracker.ietf.org/wg/aipref/about/",
       "added": "2026-11-22",
@@ -1285,9 +1285,9 @@
         "OpenAI",
         "Vercel"
       ],
-      "body": "Agent Plugins Technical Steering Committee",
-      "status": "v1.0.0 published (Aug 2026); v1.1.0 working draft",
-      "summary": "Open, vendor-neutral package format for distributing Agent Skills and MCP server configurations together across compatible clients.",
+      "body": "AAIF (Linux Foundation)",
+      "status": "v1.1.0 published Dec 16, 2026 (adds hooks); accepted into AAIF at Growth stage Dec 18, 2026",
+      "summary": "Open, vendor-neutral package format for distributing Agent Skills, MCP server configurations and hooks together across compatible clients.",
       "url": "https://github.com/agentplugins/agent-plugins-spec",
       "added": "2026-11-27",
       "verified": true
@@ -2333,6 +2333,69 @@
       "url": "https://ecma-international.org/publications-and-standards/standards/ecma-430/",
       "added": "2026-12-23",
       "verified": true
+    },
+    {
+      "id": "open-memory-protocol",
+      "name": "Open Memory Protocol (OMP)",
+      "layer": "Agent protocols",
+      "backers": [
+        "IBM",
+        "Mozilla",
+        "Cloudflare",
+        "Mastercard",
+        "Hugging Face"
+      ],
+      "body": "Open Memory Protocol Initiative (AI Disclosures Project)",
+      "status": "Pre-1.0: memory object draft v0.6.1 (Nov 25, 2026), runtime v0.1 proposal merged Dec 7, 2026; v1.0 due around the end of 2026",
+      "summary": "Lets AI agents export, import and share memories across systems while keeping provenance and deletion history.",
+      "url": "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol",
+      "added": "2026-12-24",
+      "verified": true
+    },
+    {
+      "id": "a2a-elicitation",
+      "name": "A2A Elicitation",
+      "layer": "Agent protocols",
+      "backers": [
+        "A2A project",
+        "Google"
+      ],
+      "body": "A2A project (AAIF)",
+      "status": "Experimental extension; v1 draft published Dec 16, 2026, targets A2A v1.1",
+      "summary": "Lets an agent raise several blocking or non-blocking requests for user input or approval within one A2A task.",
+      "url": "https://github.com/a2aproject/experimental-ext-elicitation/blob/main/v1/spec.md",
+      "added": "2026-12-24",
+      "verified": true
+    },
+    {
+      "id": "etsi-en-304-223",
+      "name": "ETSI EN 304 223",
+      "layer": "Security and supply chain",
+      "backers": [
+        "ETSI"
+      ],
+      "body": "ETSI TC SAI",
+      "status": "V2.1.1 (Dec 2025), announced Jan 14, 2026; companion deepfake spec TS 104 275 announced Oct 29, 2026",
+      "summary": "European standard setting baseline cyber security requirements for AI models and systems, with 13 principles across the AI life cycle.",
+      "url": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf",
+      "added": "2026-12-24",
+      "verified": true
+    },
+    {
+      "id": "en-18286",
+      "name": "EN 18286:2026",
+      "layer": "Governance",
+      "backers": [
+        "CEN",
+        "CENELEC",
+        "European Commission"
+      ],
+      "body": "CEN-CENELEC JTC 21",
+      "status": "Published Jul 2026; referenced in the EU Official Journal by Implementing Decision (EU) 2026/2274",
+      "summary": "First harmonised standard for the EU AI Act, covering the quality management system that providers of high-risk AI need under Article 17.",
+      "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-07-30-ai-quality-management/",
+      "added": "2026-12-24",
+      "verified": true
     }
   ],
   "changelog": [
@@ -2741,6 +2804,21 @@
         "agent-client-protocol",
         "opensharing",
         "webmcp"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "note": "Added the Open Memory Protocol, A2A Elicitation and two European AI standards; Agent Plugins 1.1.0 published and accepted into AAIF.",
+      "added": [
+        "open-memory-protocol",
+        "a2a-elicitation",
+        "etsi-en-304-223",
+        "en-18286"
+      ],
+      "updated": [
+        "agent-plugins",
+        "openenv",
+        "aipref"
       ]
     }
   ]
