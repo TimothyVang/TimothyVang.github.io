@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -2080,7 +2080,7 @@
         "MATEIAM Company Limited"
       ],
       "body": "Individual IETF submission (not working-group adopted)",
-      "status": "Individual Internet-Draft -01 (Dec 20, 2026)",
+      "status": "Individual Internet-Draft -02 (Dec 25, 2026)",
       "summary": "Defines an Ed25519-signed JSON receipt that commits to the model weights, engine build, input, decoding parameters and output of one inference run, plus hash logs and verification levels.",
       "url": "https://datatracker.ietf.org/doc/draft-wick-ai-inference-receipt/",
       "added": "2026-12-19",
@@ -2395,6 +2395,40 @@
       "summary": "First harmonised standard for the EU AI Act, covering the quality management system that providers of high-risk AI need under Article 17.",
       "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-07-30-ai-quality-management/",
       "added": "2026-12-24",
+      "verified": true
+    },
+    {
+      "id": "itu-t-f748-93",
+      "name": "ITU-T F.748.93",
+      "layer": "Agent protocols",
+      "backers": [
+        "ITU-T",
+        "Ant Group",
+        "Huawei",
+        "Alibaba",
+        "ZTE"
+      ],
+      "body": "ITU-T Study Group 21",
+      "status": "Approved Aug 29, 2026 and in force; full text not yet published",
+      "summary": "ITU Recommendation setting a framework and requirements for how AI agents from different systems interoperate.",
+      "url": "https://www.itu.int/rec/T-REC-F.748.93-202608-I/en",
+      "added": "2026-12-25",
+      "verified": true
+    },
+    {
+      "id": "ada-ai-agent-spec",
+      "name": "App Defense Alliance AI Agent Specification",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Google",
+        "Meta",
+        "Microsoft"
+      ],
+      "body": "App Defense Alliance",
+      "status": "Public draft, last revised Nov 4, 2026; not yet released by the Steering Committee",
+      "summary": "Security requirements and test methods for certifying mobile, desktop and web AI agents that act through connected tools.",
+      "url": "https://www.appdefensealliance.org/standards/ai-agent-security",
+      "added": "2026-12-25",
       "verified": true
     }
   ],
@@ -2819,6 +2853,17 @@
         "agent-plugins",
         "openenv",
         "aipref"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Added ITU-T F.748.93 on agent interoperability and the App Defense Alliance draft AI Agent Specification.",
+      "added": [
+        "itu-t-f748-93",
+        "ada-ai-agent-spec"
+      ],
+      "updated": [
+        "ai-inference-receipt"
       ]
     }
   ]
