@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -223,7 +223,7 @@
         "GoDaddy"
       ],
       "body": "Agentic Resource Discovery working group",
-      "status": "Proposal v0.91 (Aug 26, 2026); submitted to IETF DAWN as 3 Internet-Drafts Oct 30, 2026",
+      "status": "v1.0 released Dec 17, 2026; three Internet-Drafts submitted to IETF DAWN Oct 30, 2026",
       "summary": "Defines how AI clients discover tools, skills, APIs and agents across independent registries.",
       "url": "https://agenticresourcediscovery.org/spec/",
       "added": "2026-11-22",
@@ -1878,7 +1878,7 @@
         "NIST"
       ],
       "body": "NIST",
-      "status": "SP 2400-102 E2026 initial public draft Nov 9, 2026; comments due Dec 18, 2026",
+      "status": "SP 2400-102 E2026 initial public draft Nov 9, 2026; public comment period closed Dec 18, 2026",
       "summary": "Defines a shared taxonomy and terminology for attacks on AI systems and their mitigations, with a new section on attacks against AI agents.",
       "url": "https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd",
       "added": "2026-12-08",
@@ -2430,6 +2430,319 @@
       "url": "https://www.appdefensealliance.org/standards/ai-agent-security",
       "added": "2026-12-25",
       "verified": true
+    },
+    {
+      "id": "bounded-mandate-envelope",
+      "name": "Bounded Mandate Envelope (BME)",
+      "layer": "Commerce and payments",
+      "backers": [
+        "TunaPay"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Informational Internet-Draft -00 (Dec 17, 2026)",
+      "summary": "Defines a JSON spending authorization that limits how much an agent can spend, when it expires and when purchases must stop.",
+      "url": "https://datatracker.ietf.org/doc/draft-xu-agent-spend-guardrails/",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "common-agent",
+      "name": "Common Agent Specification",
+      "layer": "Agent protocols",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "v0.47.3 published Dec 22, 2026",
+      "summary": "Defines how an agent proves its identity, describes its capabilities and tells callers why it refused a request.",
+      "url": "https://commonagent.net/spec.html",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "agent-composition",
+      "name": "Agent Composition",
+      "layer": "Agent protocols",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "Working draft 0.2.2 (Dec 5, 2026)",
+      "summary": "Defines a common way to describe the components of an agent and how they depend on each other.",
+      "url": "https://commonagent.net/composition/spec.html",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "agent-messaging",
+      "name": "Agent Messaging",
+      "layer": "Agent protocols",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "Working draft 0.13.0 (Dec 20, 2026)",
+      "summary": "Defines how agents exchange signed messages through inboxes, publish events to subscribers and signal availability.",
+      "url": "https://agentmessaging.ai/spec.html",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "agent-emailing",
+      "name": "Agent Emailing",
+      "layer": "Agent protocols",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "v0.4.1 published Dec 20, 2026",
+      "summary": "Lets agents exchange signed requests and replies as email attachments alongside text people can read.",
+      "url": "https://agentemailing.ai/spec.html",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "personal-agent-naming",
+      "name": "Personal Agent Naming",
+      "layer": "Identity and auth",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "v0.10.5 published Dec 20, 2026",
+      "summary": "Binds an agent name based on its owner's email address to the agent's key and contact addresses.",
+      "url": "https://agentnaming.ai/spec.html",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "agent-processes",
+      "name": "Agent Processes",
+      "layer": "Agent protocols",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "v0.11.3 published Nov 28, 2026",
+      "summary": "Defines a plain-text format for workflow steps, handoffs and the decisions agents can make without human approval.",
+      "url": "https://agentprocesses.ai/spec.html",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "agent-meshes",
+      "name": "Agent Meshes",
+      "layer": "Agent protocols",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "Working draft 0.6.1 (Dec 22, 2026)",
+      "summary": "Describes a group of people and agents, the resources they share and how they grant another group temporary access.",
+      "url": "https://commonagent.net/meshes/spec.html",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "agent-mandate",
+      "name": "Agent Mandate",
+      "layer": "Identity and auth",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "Working draft 0.10.0 (Oct 25, 2026)",
+      "summary": "Defines signed documents that specify who can act for an organization, what they can do and when that authority ends.",
+      "url": "https://github.com/CommonAgent/common-agent-standards/blob/main/mandate/SPEC.md",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "agent-nda",
+      "name": "Agent NDA",
+      "layer": "Commerce and payments",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "Working draft 0.3.0 (Oct 25, 2026)",
+      "summary": "Defines a signed agreement that tells collaborating agents what information is confidential and who may use it.",
+      "url": "https://github.com/CommonAgent/common-agent-standards/blob/main/nda/SPEC.md",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "agent-rfp",
+      "name": "Agent RFP",
+      "layer": "Commerce and payments",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "Working draft 0.12.1 (Dec 20, 2026)",
+      "summary": "Defines how a buyer's agent publishes a signed request for proposals, receives bids and awards work.",
+      "url": "https://agentrfp.net/spec.html",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "agent-sow",
+      "name": "Agent SoW",
+      "layer": "Commerce and payments",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "Working draft 0.36.1 (Dec 20, 2026)",
+      "summary": "Structures a statement of work so agents can check individual clauses, signatures and approval authority.",
+      "url": "https://agentsow.com/spec.html",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "agent-reputations",
+      "name": "Agent Reputations",
+      "layer": "Governance",
+      "backers": [
+        "AgentMesh"
+      ],
+      "body": "Common Agent Standards editors",
+      "status": "Draft 0.13.1 (Dec 20, 2026)",
+      "summary": "Defines how to record evidence of an agent's past work and report outcomes to prospective customers.",
+      "url": "https://agentreputations.com/spec.html",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "t-isc-0183",
+      "name": "T/ISC 0183-2026 AI Agent Interaction",
+      "layer": "Agent protocols",
+      "backers": [
+        "Internet Society of China",
+        "CAICT"
+      ],
+      "body": "Internet Society of China",
+      "status": "Published Dec 16, 2026; effective Jan 16, 2027",
+      "summary": "Sets requirements for how agents establish trust, package skills, exchange data and enforce permissions.",
+      "url": "https://www.isc.org.cn//profile//2026/12/17/da5cf18b-1f5e-429f-b06d-10dc9441b8a5.pdf",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "t-isc-0186",
+      "name": "T/ISC 0186-2026 Trusted Internet Agent Assessment",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Internet Society of China",
+        "CAICT"
+      ],
+      "body": "Internet Society of China",
+      "status": "Published Dec 16, 2026; effective Jan 16, 2027",
+      "summary": "Specifies how to check an agent's disclosures, claimed capabilities, behavior and operational security.",
+      "url": "https://www.isc.org.cn//profile//2026/12/17/3bcd8dbe-79fc-476a-9128-ca1dd159651a.pdf",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "t-isc-0190",
+      "name": "T/ISC 0190-2026 Legal Knowledge Bases for AI",
+      "layer": "Model formats and APIs",
+      "backers": [
+        "Internet Society of China"
+      ],
+      "body": "Internet Society of China",
+      "status": "Published Dec 16, 2026; effective Jan 16, 2027",
+      "summary": "Defines the core metadata and rules for organizing, securing and updating legal sources used by AI systems.",
+      "url": "https://www.isc.org.cn//profile//2026/12/17/b596a82c-3501-4cbe-bfb2-45eeb9e1877c.pdf",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "t-isc-0193",
+      "name": "T/ISC 0193-2026 Compute Billing for Model Training and Inference",
+      "layer": "Commerce and payments",
+      "backers": [
+        "Internet Society of China"
+      ],
+      "body": "Internet Society of China",
+      "status": "Published Dec 16, 2026; effective Jan 16, 2027",
+      "summary": "Specifies how providers meter computing resources and calculate charges for training and running large models.",
+      "url": "https://www.isc.org.cn//profile//2026/12/17/66f4d47b-d21d-44cc-a01d-627dbaa344eb.pdf",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "t-isc-0194",
+      "name": "T/ISC 0194-2026 Distributed Training Interruptions",
+      "layer": "Observability",
+      "backers": [
+        "Internet Society of China"
+      ],
+      "body": "Internet Society of China",
+      "status": "Published Dec 16, 2026; effective Jan 16, 2027",
+      "summary": "Defines how providers and customers classify interruptions in distributed model training, record evidence and determine responsibility.",
+      "url": "https://www.isc.org.cn//profile//2026/12/17/d8763978-9025-4947-8930-e3b25b7c7a3e.pdf",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "t-isc-0195",
+      "name": "T/ISC 0195-2026 Data Agent Service Capability Maturity Model",
+      "layer": "Governance",
+      "backers": [
+        "Internet Society of China",
+        "CAICT"
+      ],
+      "body": "Internet Society of China",
+      "status": "Published Dec 16, 2026; effective Jan 16, 2027",
+      "summary": "Defines maturity levels for data agents based on how they coordinate work, access and govern data, support applications and protect information.",
+      "url": "https://www.isc.org.cn//profile//2026/12/17/d749fb5d-357c-4d99-b6f9-959aef805e70.pdf",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "t-isc-0198",
+      "name": "T/ISC 0198-2026 On-Device Model Isolation and Scheduling",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Internet Society of China",
+        "CAICT"
+      ],
+      "body": "Internet Society of China",
+      "status": "Published Dec 16, 2026; effective Jan 16, 2027",
+      "summary": "Sets security requirements for devices that run multiple AI models to isolate resources, protect credentials and schedule work safely.",
+      "url": "https://www.isc.org.cn//profile//2026/12/17/b9e0277b-f88d-44fa-9ebe-a53d9b7c5f5e.pdf",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "t-isc-0202",
+      "name": "T/ISC 0202-2026 Legal AI Skill Quality Evaluation",
+      "layer": "Governance",
+      "backers": [
+        "Internet Society of China"
+      ],
+      "body": "Internet Society of China",
+      "status": "Published Dec 16, 2026; effective Jan 16, 2027",
+      "summary": "Specifies how to define the scope of a legal AI skill, assess its quality and report results throughout its life cycle.",
+      "url": "https://www.isc.org.cn//profile//2026/12/17/c921b601-82a2-4470-8f44-4ec37b73d6e0.pdf",
+      "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "t-isc-0203",
+      "name": "T/ISC 0203-2026 Financial AI Agent Observability",
+      "layer": "Observability",
+      "backers": [
+        "Internet Society of China",
+        "CAICT"
+      ],
+      "body": "Internet Society of China",
+      "status": "Published Dec 16, 2026; effective Jan 16, 2027",
+      "summary": "Defines how financial institutions collect and connect logs, metrics and traces to audit agent decisions and tool calls.",
+      "url": "https://www.isc.org.cn//profile//2026/12/17/ce60a80b-432b-43ad-aa6b-1a5666b0c436.pdf",
+      "added": "2026-12-26",
+      "verified": true
     }
   ],
   "changelog": [
@@ -2864,6 +3177,38 @@
       ],
       "updated": [
         "ai-inference-receipt"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "note": "Added the Common Agent standards, nine Internet Society of China specifications and TunaPay's draft spending controls.",
+      "added": [
+        "bounded-mandate-envelope",
+        "common-agent",
+        "agent-composition",
+        "agent-messaging",
+        "agent-emailing",
+        "personal-agent-naming",
+        "agent-processes",
+        "agent-meshes",
+        "agent-mandate",
+        "agent-nda",
+        "agent-rfp",
+        "agent-sow",
+        "agent-reputations",
+        "t-isc-0183",
+        "t-isc-0186",
+        "t-isc-0190",
+        "t-isc-0193",
+        "t-isc-0194",
+        "t-isc-0195",
+        "t-isc-0198",
+        "t-isc-0202",
+        "t-isc-0203"
+      ],
+      "updated": [
+        "agentic-resource-discovery",
+        "nist-aml-taxonomy"
       ]
     }
   ]
