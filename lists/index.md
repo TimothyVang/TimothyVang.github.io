@@ -8,6 +8,7 @@ Ask the person what they do for work, open the list below that fits them best, a
 
 ## All lists (newest first)
 
+- 2026-12-27: 5 open-source clinic and patient record tools (for clinic teams, 5 tools): https://timothyvang.github.io/lists/2026-12-27-clinics.md
 - 2026-12-08: 8 free 2026 open-source AI game-dev repos and agent skills (for people using AI like Claude Code to build games, 8 tools): https://timothyvang.github.io/lists/2026-12-08-ai-game-dev.md
 - 2026-12-06: 8 fastest-growing GitHub tools (Dec 6, 2026) (for developers, AI builders, security engineers, and solo creators, 8 tools): https://timothyvang.github.io/lists/2026-12-06-trending-viral.md
 - 2026-12-05: 8 FREE open-source purple-team tools to test your own alerts (for teams where attackers and defenders work together to test alarms (purple team), 8 tools): https://timothyvang.github.io/lists/2026-12-05-purple-team.md

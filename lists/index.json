@@ -1,5 +1,23 @@
 [
  {
+  "slug": "2026-12-27-clinics",
+  "date": "2026-12-27",
+  "title": "5 open-source clinic and patient record tools",
+  "track": "industry",
+  "topic": "clinics",
+  "who": "clinic teams",
+  "count": 5,
+  "tools": [
+   "OpenScribe",
+   "marley",
+   "ICTHospital",
+   "ehrbase",
+   "ehrapy"
+  ],
+  "prompt": "/goal in chatgpt):",
+  "url": "https://timothyvang.github.io/lists/2026-12-27-clinics.md"
+ },
+ {
   "slug": "2026-12-08-ai-game-dev",
   "date": "2026-12-08",
   "title": "8 free 2026 open-source AI game-dev repos and agent skills",
