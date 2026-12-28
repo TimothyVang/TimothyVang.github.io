@@ -1,5 +1,23 @@
 [
  {
+  "slug": "2026-12-28-restaurants",
+  "date": "2026-12-28",
+  "title": "5 restaurant POS, ordering, and booking repos",
+  "track": "industry",
+  "topic": "restaurants",
+  "who": "restaurant owners",
+  "count": 5,
+  "tools": [
+   "orderrestro",
+   "TastyIgniter",
+   "openresto",
+   "food-delivery-multivendor",
+   "Sistema-Restaurante"
+  ],
+  "prompt": "/goal in chatgpt):",
+  "url": "https://timothyvang.github.io/lists/2026-12-28-restaurants.md"
+ },
+ {
   "slug": "2026-12-27-clinics",
   "date": "2026-12-27",
   "title": "5 open-source clinic and patient record tools",
