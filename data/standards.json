@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -1962,7 +1962,7 @@
         "Sencor AI"
       ],
       "body": "Individual IETF submission (not working-group adopted)",
-      "status": "Experimental individual Internet-Draft -00 (Dec 9, 2026)",
+      "status": "Experimental individual Internet-Draft -01 (posted Dec 26, 2026)",
       "summary": "Defines how to check signed grants, revocations and timestamps to determine whether an agent had authority when it acted.",
       "url": "https://datatracker.ietf.org/doc/draft-wright-agent-authority-record/",
       "added": "2026-12-13",
@@ -3209,6 +3209,12 @@
       "updated": [
         "agentic-resource-discovery",
         "nist-aml-taxonomy"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "updated": [
+        "agent-authority-record"
       ]
     }
   ]
