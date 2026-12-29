@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -2294,7 +2294,7 @@
         "LG Ads"
       ],
       "body": "AgenticAdvertising.org (Apache 2.0)",
-      "status": "v3.3 generally available Dec 3, 2026; patch 3.3.7 released Dec 20, 2026",
+      "status": "v3.3.7 released Dec 20, 2026; v4.0.0-beta.1 prerelease Dec 26, 2026",
       "summary": "Lets AI agents discover, plan, buy and measure advertising across platforms over MCP and A2A.",
       "url": "https://github.com/adcontextprotocol/adcp",
       "added": "2026-12-23",
@@ -2742,6 +2742,76 @@
       "summary": "Defines how financial institutions collect and connect logs, metrics and traces to audit agent decisions and tool calls.",
       "url": "https://www.isc.org.cn//profile//2026/12/17/ce60a80b-432b-43ad-aa6b-1a5666b0c436.pdf",
       "added": "2026-12-26",
+      "verified": true
+    },
+    {
+      "id": "owasp-aos",
+      "name": "OWASP Agent Observability Standard (AOS)",
+      "layer": "Observability",
+      "backers": [
+        "OWASP"
+      ],
+      "body": "OWASP",
+      "status": "Working draft; instrumentation spec v0.1.0 as of Dec 29, 2026",
+      "summary": "Defines how to trace agent actions and list the tools, models and other components an agent uses.",
+      "url": "https://aos.owasp.org/aos/",
+      "added": "2026-12-29",
+      "verified": true
+    },
+    {
+      "id": "agent-action-capsule",
+      "name": "Agent Action Capsule Profile for SCITT",
+      "layer": "Security and supply chain",
+      "backers": [
+        "Action State Group"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Internet-Draft -07 posted Dec 19, 2026",
+      "summary": "Records whether an agent action was blocked or attempted and distinguishes a dispatched request from a confirmed result.",
+      "url": "https://datatracker.ietf.org/doc/draft-mih-scitt-agent-action-capsule/",
+      "added": "2026-12-29",
+      "verified": true
+    },
+    {
+      "id": "portable-proof",
+      "name": "Portable Proof",
+      "layer": "Identity and auth",
+      "backers": [
+        "Proofable"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Informational Internet-Draft -00 posted Dec 20, 2026",
+      "summary": "Defines signed records that let another service verify offline who authorized an agent action and what limits applied.",
+      "url": "https://datatracker.ietf.org/doc/draft-leal-portable-proof/",
+      "added": "2026-12-29",
+      "verified": true
+    },
+    {
+      "id": "agis",
+      "name": "Agent Identity System (AgIS)",
+      "layer": "Identity and auth",
+      "backers": [
+        "EPICORTEK Technologies"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Informational Internet-Draft -01 posted Dec 22, 2026",
+      "summary": "Uses DNS records and agent cards to verify an agent's identity, signed requests and delegated authority.",
+      "url": "https://datatracker.ietf.org/doc/draft-ayoub-agis-agent-identity-system/",
+      "added": "2026-12-29",
+      "verified": true
+    },
+    {
+      "id": "vernot",
+      "name": "VERNOT: Verified Notation for AI Agent Messages",
+      "layer": "Agent protocols",
+      "backers": [
+        "Cipher & Row"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Informational Internet-Draft -02 posted Dec 25, 2026",
+      "summary": "Defines text and binary formats for agent messages, including options for signing and encrypting them.",
+      "url": "https://datatracker.ietf.org/doc/draft-cipherandrow-vernot/",
+      "added": "2026-12-29",
       "verified": true
     }
   ],
@@ -3215,6 +3285,19 @@
       "date": "2026-12-28",
       "updated": [
         "agent-authority-record"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "added": [
+        "owasp-aos",
+        "agent-action-capsule",
+        "portable-proof",
+        "agis",
+        "vernot"
+      ],
+      "updated": [
+        "adcp"
       ]
     }
   ]
