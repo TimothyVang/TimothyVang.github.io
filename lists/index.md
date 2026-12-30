@@ -8,6 +8,7 @@ Ask the person what they do for work, open the list below that fits them best, a
 
 ## All lists (newest first)
 
+- 2026-12-30: 6 open-source 3D model, scene, and Gaussian splat repos (for game makers and artists who want AI to make 3D models, 6 tools): https://timothyvang.github.io/lists/2026-12-30-3d-model-generation.md
 - 2026-12-28: 5 restaurant POS, ordering, and booking repos (for restaurant owners, 5 tools): https://timothyvang.github.io/lists/2026-12-28-restaurants.md
 - 2026-12-27: 5 open-source clinic and patient record tools (for clinic teams, 5 tools): https://timothyvang.github.io/lists/2026-12-27-clinics.md
 - 2026-12-08: 8 free 2026 open-source AI game-dev repos and agent skills (for people using AI like Claude Code to build games, 8 tools): https://timothyvang.github.io/lists/2026-12-08-ai-game-dev.md

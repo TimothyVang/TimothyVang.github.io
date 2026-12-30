@@ -1,5 +1,24 @@
 [
  {
+  "slug": "2026-12-30-3d-model-generation",
+  "date": "2026-12-30",
+  "title": "6 open-source 3D model, scene, and Gaussian splat repos",
+  "track": "game-ai",
+  "topic": "3d-model-generation",
+  "who": "game makers and artists who want AI to make 3D models",
+  "count": 6,
+  "tools": [
+   "blender-anything",
+   "just-add-z",
+   "Anyone3D",
+   "mote",
+   "supersplat",
+   "map-anything"
+  ],
+  "prompt": "/goal in chatgpt):",
+  "url": "https://timothyvang.github.io/lists/2026-12-30-3d-model-generation.md"
+ },
+ {
   "slug": "2026-12-28-restaurants",
   "date": "2026-12-28",
   "title": "5 restaurant POS, ordering, and booking repos",
