@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "layers": [
     "Agent protocols",
     "Agent UI",
@@ -2080,7 +2080,7 @@
         "MATEIAM Company Limited"
       ],
       "body": "Individual IETF submission (not working-group adopted)",
-      "status": "Individual Internet-Draft -02 (Dec 25, 2026)",
+      "status": "Individual Internet-Draft -03 (Dec 30, 2026)",
       "summary": "Defines an Ed25519-signed JSON receipt that commits to the model weights, engine build, input, decoding parameters and output of one inference run, plus hash logs and verification levels.",
       "url": "https://datatracker.ietf.org/doc/draft-wick-ai-inference-receipt/",
       "added": "2026-12-19",
@@ -2453,7 +2453,7 @@
         "AgentMesh"
       ],
       "body": "Common Agent Standards editors",
-      "status": "v0.47.3 published Dec 22, 2026",
+      "status": "v0.48.3 published Dec 29, 2026",
       "summary": "Defines how an agent proves its identity, describes its capabilities and tells callers why it refused a request.",
       "url": "https://commonagent.net/spec.html",
       "added": "2026-12-26",
@@ -2537,7 +2537,7 @@
         "AgentMesh"
       ],
       "body": "Common Agent Standards editors",
-      "status": "Working draft 0.6.1 (Dec 22, 2026)",
+      "status": "Working draft 0.7.1 (Dec 29, 2026)",
       "summary": "Describes a group of people and agents, the resources they share and how they grant another group temporary access.",
       "url": "https://commonagent.net/meshes/spec.html",
       "added": "2026-12-26",
@@ -2780,7 +2780,7 @@
         "Proofable"
       ],
       "body": "Individual IETF submission (not working-group adopted)",
-      "status": "Informational Internet-Draft -00 posted Dec 20, 2026",
+      "status": "Informational Internet-Draft -01 posted Dec 29, 2026",
       "summary": "Defines signed records that let another service verify offline who authorized an agent action and what limits applied.",
       "url": "https://datatracker.ietf.org/doc/draft-leal-portable-proof/",
       "added": "2026-12-29",
@@ -2812,6 +2812,34 @@
       "summary": "Defines text and binary formats for agent messages, including options for signing and encrypting them.",
       "url": "https://datatracker.ietf.org/doc/draft-cipherandrow-vernot/",
       "added": "2026-12-29",
+      "verified": true
+    },
+    {
+      "id": "ai-training-receipt",
+      "name": "Cryptographic Receipts for Verifiable AI Training, Adaptation, and Compression",
+      "layer": "Security and supply chain",
+      "backers": [
+        "MATEIAM Company Limited"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Informational Internet-Draft -00 posted Dec 30, 2026",
+      "summary": "Defines receipts that let reviewers check offline which data, settings and model weights were recorded for a training, adaptation or compression run.",
+      "url": "https://datatracker.ietf.org/doc/draft-wick-ai-training-receipt/",
+      "added": "2026-12-31",
+      "verified": true
+    },
+    {
+      "id": "ai-cross-silicon-handoff",
+      "name": "Cryptographic Protocol and Receipts for Bidirectional 0-ULP Cross-Silicon AI Execution Handoff",
+      "layer": "Security and supply chain",
+      "backers": [
+        "MATEIAM Company Limited"
+      ],
+      "body": "Individual IETF submission (not working-group adopted)",
+      "status": "Informational Internet-Draft -00 posted Dec 31, 2026",
+      "summary": "Defines how to transfer an AI computation between different accelerators and verify that it resumed from the same checkpoint.",
+      "url": "https://datatracker.ietf.org/doc/draft-wick-ai-cross-silicon-handoff/",
+      "added": "2026-12-31",
       "verified": true
     }
   ],
@@ -3298,6 +3326,19 @@
       ],
       "updated": [
         "adcp"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "added": [
+        "ai-training-receipt",
+        "ai-cross-silicon-handoff"
+      ],
+      "updated": [
+        "ai-inference-receipt",
+        "common-agent",
+        "agent-meshes",
+        "portable-proof"
       ]
     }
   ]
